@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:11:48.618362+00:00",
+ "updated": "2026-12-02T20:32:17.850365+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -1125,7 +1125,7 @@
   },
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convpostularjefedpto.aspx?i=3564",
-   "title": "Jefatura de Departamento",
+   "title": "Jefatura Depto. Estudios y Gestión de la Inversión",
    "company": "Subsecretaría de Evaluación Social",
    "url": "https://www.empleospublicos.cl/pub/convocatorias/convpostularjefedpto.aspx?i=3564",
    "location": "Santiago",
@@ -1138,7 +1138,7 @@
    "category": "sector-publico",
    "source": "Empleos Públicos",
    "modality": "",
-   "deadline": "",
+   "deadline": "2026-12-23",
    "applied_date": "",
    "match_pct": 30,
    "cv_listo": false,
@@ -2844,13 +2844,13 @@
    "id": "muro:colunga-coordinador-sistemas-locales-ninez-2026-12",
    "title": "Coordinador(a) Sistemas Locales de la Niñez II",
    "company": "Fundación Colunga",
-   "url": "https://lnkd.in/dHdaFR3n",
+   "url": "https://fundacioncolunga.buk.cl/s/GkEDThou5a2xGDYW",
    "location": "Santiago",
    "city": "Santiago",
    "first_seen": "2026-12-02",
    "date_posted": "2026-12-01",
    "fit": "medium",
-   "status": "nueva",
+   "status": "postulada",
    "salary": "",
    "category": "ong",
    "source": "LinkedIn (muro)",
@@ -2859,7 +2859,7 @@
    "applied_date": "",
    "match_pct": 45,
    "cv_listo": false,
-   "etapa": "pendiente",
+   "etapa": "postulada",
    "motivo": ""
   },
   {
@@ -2944,6 +2944,28 @@
    "source": "LinkedIn (muro)",
    "modality": "",
    "deadline": "2026-12-09",
+   "applied_date": "",
+   "match_pct": 10,
+   "cv_listo": false,
+   "etapa": "descartada",
+   "motivo": ""
+  },
+  {
+   "id": "https://www.empleospublicos.cl/pub/convocatorias/convpostularjefedpto.aspx?i=3566",
+   "title": "Jefatura Depto. Metodologías",
+   "company": "Subsecretaría de Evaluación Social",
+   "url": "https://www.empleospublicos.cl/pub/convocatorias/convpostularjefedpto.aspx?i=3566",
+   "location": "Santiago",
+   "city": "Santiago",
+   "first_seen": "2026-12-02",
+   "date_posted": "2026-12-01",
+   "fit": "low",
+   "status": "descartada",
+   "salary": "",
+   "category": "sector-publico",
+   "source": "Empleos Públicos",
+   "modality": "",
+   "deadline": "2026-12-23",
    "applied_date": "",
    "match_pct": 10,
    "cv_listo": false,
@@ -30433,6 +30455,15 @@
  "postulaciones": [
   {
    "etapa": "sin_respuesta",
+   "empresa": "Fundación Colunga",
+   "cargo": "Coordinador(a) de Proyecto Sistemas Locales de la Niñez II",
+   "fecha": "2026-12-02",
+   "canal": "Buk (fundacioncolunga.buk.cl)",
+   "detalle": "Postulada en el portal Buk el 02-12, con CV y carta.",
+   "url": "https://fundacioncolunga.buk.cl/s/GkEDThou5a2xGDYW"
+  },
+  {
+   "etapa": "sin_respuesta",
    "empresa": "ClearData Consultores",
    "cargo": "Analista de datos y estrategia",
    "fecha": "2026-11-26",
@@ -32918,7 +32949,7 @@
   },
   {
    "date": "2026-12-02",
-   "new": 78,
+   "new": 79,
    "new_high": 1,
    "new_ids": [
     "https://www.linkedin.com/jobs/view/4497697434",
@@ -32998,9 +33029,10 @@
     "muro:uah-coordinacion-academica-administracion-publica-2026-12",
     "muro:ciudad-emergente-coordinador-territorial-2026-12",
     "muro:caf-jovenes-profesionales-2026-12",
-    "muro:tc-abogado-analista-estudios-2026-12"
+    "muro:tc-abogado-analista-estudios-2026-12",
+    "https://www.empleospublicos.cl/pub/convocatorias/convpostularjefedpto.aspx?i=3566"
    ],
-   "cumulative": 1383
+   "cumulative": 1384
   }
  ],
  "reporte": {
