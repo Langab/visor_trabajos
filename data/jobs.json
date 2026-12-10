@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:34:47.066388+00:00",
+ "updated": "2026-12-10T14:02:51.481763+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -4369,7 +4369,7 @@
    "first_seen": "2026-12-07",
    "date_posted": "2026-12-07",
    "fit": "high",
-   "status": "nueva",
+   "status": "evaluada",
    "salary": "",
    "category": "datos",
    "source": "LinkedIn",
@@ -4377,7 +4377,7 @@
    "deadline": "",
    "applied_date": "",
    "match_pct": 75,
-   "cv_listo": false,
+   "cv_listo": true,
    "etapa": "pendiente",
    "motivo": ""
   },
@@ -11894,7 +11894,7 @@
    "first_seen": "2026-11-30",
    "date_posted": "2026-11-27",
    "fit": "high",
-   "status": "cv_listo",
+   "status": "cerrada",
    "salary": "",
    "category": "investigacion",
    "source": "LinkedIn",
@@ -11902,9 +11902,9 @@
    "deadline": "",
    "applied_date": "",
    "match_pct": 80,
-   "cv_listo": true,
-   "etapa": "pendiente",
-   "motivo": ""
+   "cv_listo": false,
+   "etapa": "caducada",
+   "motivo": "Marcada como cerrada"
   },
   {
    "id": "https://www.linkedin.com/jobs/view/4495831208",
@@ -15107,7 +15107,7 @@
    "first_seen": "2026-11-23",
    "date_posted": "2026-11-21",
    "fit": "high",
-   "status": "nueva",
+   "status": "evaluada",
    "salary": "",
    "category": "datos-bi",
    "source": "LinkedIn",
