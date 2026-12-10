@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:01:19.555894+00:00",
+ "updated": "2026-12-10T13:24:51.476618+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -1407,6 +1407,28 @@
    "match_pct": 40,
    "cv_listo": false,
    "etapa": "descartada",
+   "motivo": ""
+  },
+  {
+   "id": "muro:uah-fondecyt-musica-urbana-asistente-2027",
+   "title": "Asistente de investigación 2027 (Fondecyt de Iniciación, música urbana)",
+   "company": "Universidad Alberto Hurtado",
+   "url": "https://www.linkedin.com/posts/sebastianmunozt_convocatoria-asistente-activity-7536567433684279297-fDTc",
+   "location": "Santiago",
+   "city": "Santiago",
+   "first_seen": "2026-12-10",
+   "date_posted": "2026-12-10",
+   "fit": "high",
+   "status": "cv_listo",
+   "salary": "",
+   "category": "",
+   "source": "LinkedIn (muro)",
+   "modality": "",
+   "deadline": "2027-01-18",
+   "applied_date": "",
+   "match_pct": 70,
+   "cv_listo": true,
+   "etapa": "pendiente",
    "motivo": ""
   },
   {
@@ -40401,8 +40423,8 @@
   },
   {
    "date": "2026-12-10",
-   "new": 128,
-   "new_high": 1,
+   "new": 129,
+   "new_high": 2,
    "new_ids": [
     "https://www.linkedin.com/jobs/view/4498328707",
     "https://www.linkedin.com/jobs/view/4500627616",
@@ -40456,6 +40478,7 @@
     "muro:espacio-publico-mesa-ninez-2026-12",
     "muro:casaideas-operaciones-ecommerce-2026-12",
     "muro:proyecto-tres-evaluacion-2026-12",
+    "muro:uah-fondecyt-musica-urbana-asistente-2027",
     "https://www.linkedin.com/jobs/view/4500481629",
     "https://www.linkedin.com/jobs/view/4500467333",
     "https://www.linkedin.com/jobs/view/4483277952",
@@ -40533,7 +40556,7 @@
     "https://www.linkedin.com/jobs/view/4497812592",
     "https://www.linkedin.com/jobs/view/4500289470"
    ],
-   "cumulative": 1709
+   "cumulative": 1710
   }
  ],
  "reporte": {
