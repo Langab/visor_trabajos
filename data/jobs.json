@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:10:59.607210+00:00",
+ "updated": "2026-12-10T15:25:49.946573+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -4369,7 +4369,7 @@
    "first_seen": "2026-12-07",
    "date_posted": "2026-12-07",
    "fit": "high",
-   "status": "evaluada",
+   "status": "postulada",
    "salary": "",
    "category": "datos",
    "source": "LinkedIn",
@@ -4377,8 +4377,8 @@
    "deadline": "",
    "applied_date": "",
    "match_pct": 75,
-   "cv_listo": true,
-   "etapa": "pendiente",
+   "cv_listo": false,
+   "etapa": "postulada",
    "motivo": ""
   },
   {
@@ -37653,6 +37653,15 @@
    "canal": "Portal Concurso Externo UChile (trabajando.cl)",
    "detalle": "Postulada el 10-12 con CV y carta. El portal anuncia una evaluación en línea por correo.",
    "url": "https://externouchile.trabajando.cl/trabajo/6158649-analista-de-datos"
+  },
+  {
+   "etapa": "sin_respuesta",
+   "empresa": "Universidad de los Andes",
+   "cargo": "Analista de Gobierno de Datos (Dirección de Planificación y Desarrollo)",
+   "fecha": "2026-12-10",
+   "canal": "Portal de empleos UANDES (trabajando.cl)",
+   "detalle": "Postulada el 10-12 con CV y carta.",
+   "url": "https://www.linkedin.com/jobs/view/4499401965"
   },
   {
    "etapa": "sin_respuesta",
