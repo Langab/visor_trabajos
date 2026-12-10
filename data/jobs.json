@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:31:21.107027+00:00",
+ "updated": "2026-12-10T13:34:47.066388+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -5777,7 +5777,7 @@
    "first_seen": "2026-12-09",
    "date_posted": "2026-12-07",
    "fit": "high",
-   "status": "evaluada",
+   "status": "postulada",
    "salary": "",
    "category": "",
    "source": "Empleos Públicos",
@@ -5785,8 +5785,8 @@
    "deadline": "2026-12-15",
    "applied_date": "",
    "match_pct": 68,
-   "cv_listo": true,
-   "etapa": "pendiente",
+   "cv_listo": false,
+   "etapa": "postulada",
    "motivo": ""
   },
   {
@@ -37635,6 +37635,15 @@
    "canal": "Correo directo",
    "detalle": "Carta, CV y certificados enviados por correo al investigador responsable y a la coordinadora.",
    "url": "https://www.linkedin.com/posts/sebastianmunozt_convocatoria-asistente-activity-7536567433684279297-fDTc"
+  },
+  {
+   "etapa": "sin_respuesta",
+   "empresa": "Servicio Local de Educación Pública Los Parques",
+   "cargo": "Profesional de Monitoreo y Seguimiento de Procesos y Resultados Educativos",
+   "fecha": "2026-12-10",
+   "canal": "Empleos Públicos",
+   "detalle": "Postulada en Empleos Públicos el 10-12, con CV del portal y certificados. Evaluación del 16 al 31-12.",
+   "url": "https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=136180"
   },
   {
    "etapa": "sin_respuesta",
