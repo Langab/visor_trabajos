@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T03:47:57.065742+00:00",
+ "updated": "2026-12-10T04:32:58.544287+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -2937,7 +2937,7 @@
    "first_seen": "2026-12-09",
    "date_posted": "2026-12-07",
    "fit": "high",
-   "status": "nueva",
+   "status": "evaluada",
    "salary": "",
    "category": "",
    "source": "Empleos Públicos",
@@ -2945,7 +2945,7 @@
    "deadline": "2026-12-15",
    "applied_date": "",
    "match_pct": 68,
-   "cv_listo": false,
+   "cv_listo": true,
    "etapa": "pendiente",
    "motivo": ""
   },
