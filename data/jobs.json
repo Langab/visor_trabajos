@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:02:51.481763+00:00",
+ "updated": "2026-12-10T14:10:59.607210+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -1303,7 +1303,7 @@
    "id": "muro:cepal-ilpes-senior-research-assistant-2026-12",
    "title": "Senior Research Assistant, Social Affairs (G7)",
    "company": "CEPAL (ILPES)",
-   "url": "https://lnkd.in/d4Ky25cc",
+   "url": "https://careers.un.org/jobSearchDescription/289316?language=en",
    "location": "Santiago",
    "city": "Santiago",
    "first_seen": "2026-12-10",
@@ -6789,7 +6789,7 @@
    "first_seen": "2026-12-07",
    "date_posted": "2026-12-04",
    "fit": "high",
-   "status": "nueva",
+   "status": "postulada",
    "salary": "",
    "category": "",
    "source": "LinkedIn (muro)",
@@ -6798,7 +6798,7 @@
    "applied_date": "",
    "match_pct": 65,
    "cv_listo": false,
-   "etapa": "pendiente",
+   "etapa": "postulada",
    "motivo": ""
   },
   {
@@ -37644,6 +37644,15 @@
    "canal": "Empleos Públicos",
    "detalle": "Postulada en Empleos Públicos el 10-12, con CV del portal y certificados. Evaluación del 16 al 31-12.",
    "url": "https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=136180"
+  },
+  {
+   "etapa": "sin_respuesta",
+   "empresa": "Universidad de Chile, Facultad de Economía y Negocios",
+   "cargo": "Analista de Datos (Marketing y Comunicaciones del DCS y UEjecutivos)",
+   "fecha": "2026-12-10",
+   "canal": "Portal Concurso Externo UChile (trabajando.cl)",
+   "detalle": "Postulada el 10-12 con CV y carta. El portal anuncia una evaluación en línea por correo.",
+   "url": "https://externouchile.trabajando.cl/trabajo/6158649-analista-de-datos"
   },
   {
    "etapa": "sin_respuesta",
