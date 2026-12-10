@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:24:51.476618+00:00",
+ "updated": "2026-12-10T13:31:21.107027+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -1419,7 +1419,7 @@
    "first_seen": "2026-12-10",
    "date_posted": "2026-12-10",
    "fit": "high",
-   "status": "cv_listo",
+   "status": "postulada",
    "salary": "",
    "category": "",
    "source": "LinkedIn (muro)",
@@ -1427,8 +1427,8 @@
    "deadline": "2027-01-18",
    "applied_date": "",
    "match_pct": 70,
-   "cv_listo": true,
-   "etapa": "pendiente",
+   "cv_listo": false,
+   "etapa": "postulada",
    "motivo": ""
   },
   {
@@ -37627,6 +37627,15 @@
   }
  ],
  "postulaciones": [
+  {
+   "etapa": "sin_respuesta",
+   "empresa": "Universidad Alberto Hurtado (Fondecyt de Iniciación)",
+   "cargo": "Asistente de investigación 2027, música urbana",
+   "fecha": "2026-12-10",
+   "canal": "Correo directo",
+   "detalle": "Carta, CV y certificados enviados por correo al investigador responsable y a la coordinadora.",
+   "url": "https://www.linkedin.com/posts/sebastianmunozt_convocatoria-asistente-activity-7536567433684279297-fDTc"
+  },
   {
    "etapa": "sin_respuesta",
    "empresa": "Fundación Colunga",
