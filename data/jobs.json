@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:55:18.170048+00:00",
+ "updated": "2026-12-11T02:40:52.603364+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -2277,7 +2277,7 @@
    "first_seen": "2026-12-10",
    "date_posted": "2026-12-10",
    "fit": "high",
-   "status": "evaluada",
+   "status": "postulada",
    "salary": "",
    "category": "datos-bi",
    "source": "LinkedIn",
@@ -2285,8 +2285,8 @@
    "deadline": "",
    "applied_date": "",
    "match_pct": 70,
-   "cv_listo": true,
-   "etapa": "pendiente",
+   "cv_listo": false,
+   "etapa": "postulada",
    "motivo": ""
   },
   {
@@ -38850,6 +38850,15 @@
    "canal": "Portal de empleos UANDES (trabajando.cl)",
    "detalle": "Postulada el 10-12 con CV y carta.",
    "url": "https://www.linkedin.com/jobs/view/4499401965"
+  },
+  {
+   "etapa": "sin_respuesta",
+   "empresa": "EvolvIT SpA",
+   "cargo": "Especialista en Gobierno de Datos – Semi Senior",
+   "fecha": "2026-12-10",
+   "canal": "Correo",
+   "detalle": "CV y carta enviados por correo, como pedía el aviso de LinkedIn.",
+   "url": "https://www.linkedin.com/jobs/view/4498774742"
   },
   {
    "etapa": "sin_respuesta",
