@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:11:20.153949+00:00",
+ "updated": "2026-12-12T16:05:48.210436+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -2497,7 +2497,7 @@
    "first_seen": "2026-12-11",
    "date_posted": "2026-12-11",
    "fit": "high",
-   "status": "cv_listo",
+   "status": "postulada",
    "salary": "$4.006.458 bruta promedio",
    "category": "datos-bi",
    "source": "Empleos Públicos",
@@ -2505,8 +2505,8 @@
    "deadline": "2026-12-17",
    "applied_date": "",
    "match_pct": 78,
-   "cv_listo": true,
-   "etapa": "pendiente",
+   "cv_listo": false,
+   "etapa": "postulada",
    "motivo": ""
   },
   {
@@ -4882,8 +4882,8 @@
    "applied_date": "",
    "match_pct": 50,
    "cv_listo": false,
-   "etapa": "pendiente",
-   "motivo": ""
+   "etapa": "caducada",
+   "motivo": "Plazo vencido el 11-12-2026"
   },
   {
    "id": "muro:udp-eap-docente-diseno-evaluacion-proyectos-2027",
@@ -7964,8 +7964,8 @@
    "applied_date": "",
    "match_pct": 55,
    "cv_listo": false,
-   "etapa": "pendiente",
-   "motivo": ""
+   "etapa": "caducada",
+   "motivo": "Plazo vencido el 11-12-2026"
   },
   {
    "id": "muro:cepal-consultoria-educacion-indigena-2026-12",
@@ -27084,8 +27084,8 @@
    "applied_date": "",
    "match_pct": null,
    "cv_listo": false,
-   "etapa": "pendiente",
-   "motivo": ""
+   "etapa": "caducada",
+   "motivo": "Más de 45 días publicada, sin plazo"
   },
   {
    "id": "https://ow.ly/E4Re5101pnz",
@@ -27128,8 +27128,8 @@
    "applied_date": "",
    "match_pct": null,
    "cv_listo": false,
-   "etapa": "pendiente",
-   "motivo": ""
+   "etapa": "caducada",
+   "motivo": "Más de 45 días publicada, sin plazo"
   },
   {
    "id": "https://lnkd.in/dUcYgtp7",
@@ -27172,8 +27172,8 @@
    "applied_date": "",
    "match_pct": null,
    "cv_listo": false,
-   "etapa": "pendiente",
-   "motivo": ""
+   "etapa": "caducada",
+   "motivo": "Más de 45 días publicada, sin plazo"
   },
   {
    "id": "muro:2026-10-27:18",
@@ -27194,8 +27194,8 @@
    "applied_date": "",
    "match_pct": null,
    "cv_listo": false,
-   "etapa": "pendiente",
-   "motivo": ""
+   "etapa": "caducada",
+   "motivo": "Más de 45 días publicada, sin plazo"
   },
   {
    "id": "muro:2026-10-27:22",
@@ -27282,8 +27282,8 @@
    "applied_date": "",
    "match_pct": null,
    "cv_listo": false,
-   "etapa": "pendiente",
-   "motivo": ""
+   "etapa": "caducada",
+   "motivo": "Más de 45 días publicada, sin plazo"
   },
   {
    "id": "https://lnkd.in/danZXQup",
@@ -27568,8 +27568,8 @@
    "applied_date": "",
    "match_pct": null,
    "cv_listo": false,
-   "etapa": "pendiente",
-   "motivo": ""
+   "etapa": "caducada",
+   "motivo": "Más de 45 días publicada, sin plazo"
   },
   {
    "id": "https://lnkd.in/ewpa8b-G",
@@ -27590,8 +27590,8 @@
    "applied_date": "",
    "match_pct": null,
    "cv_listo": false,
-   "etapa": "pendiente",
-   "motivo": ""
+   "etapa": "caducada",
+   "motivo": "Más de 45 días publicada, sin plazo"
   },
   {
    "id": "https://lnkd.in/d92NpS8H#muro0",
@@ -27612,8 +27612,8 @@
    "applied_date": "",
    "match_pct": null,
    "cv_listo": false,
-   "etapa": "pendiente",
-   "motivo": ""
+   "etapa": "caducada",
+   "motivo": "Más de 45 días publicada, sin plazo"
   },
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=144329",
@@ -27656,8 +27656,8 @@
    "applied_date": "",
    "match_pct": null,
    "cv_listo": false,
-   "etapa": "pendiente",
-   "motivo": ""
+   "etapa": "caducada",
+   "motivo": "Más de 45 días publicada, sin plazo"
   },
   {
    "id": "https://www.linkedin.com/jobs/view/4484225920",
@@ -41147,6 +41147,15 @@
   }
  ],
  "postulaciones": [
+  {
+   "etapa": "sin_respuesta",
+   "empresa": "Subsecretaría de Evaluación Social",
+   "cargo": "Coordinador(a) de Investigación Social",
+   "fecha": "2026-12-12",
+   "canal": "Empleos Públicos",
+   "detalle": "Postulada el 12-12. Evaluación del 18-12 al 19-01-2027.",
+   "url": "https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=144807&c=0&j=0&tipo=convpostularavisoTrabajo"
+  },
   {
    "etapa": "sin_respuesta",
    "empresa": "Gobierno de Santiago (DIDESOH)",
