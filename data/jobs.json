@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:10:34.992905+00:00",
+ "updated": "2026-12-12T22:37:03.087685+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -693,7 +693,7 @@
    "first_seen": "2026-12-12",
    "date_posted": "",
    "fit": "high",
-   "status": "nueva",
+   "status": "evaluada",
    "salary": "",
    "category": "datos-bi",
    "source": "Empleos con propósito",
@@ -701,7 +701,7 @@
    "deadline": "",
    "applied_date": "",
    "match_pct": 72,
-   "cv_listo": false,
+   "cv_listo": true,
    "etapa": "pendiente",
    "motivo": ""
   },
@@ -18737,7 +18737,7 @@
    "first_seen": "2026-12-12",
    "date_posted": "2026-11-30",
    "fit": "high",
-   "status": "nueva",
+   "status": "evaluada",
    "salary": "",
    "category": "datos-bi",
    "source": "Empleos con propósito",
@@ -18745,7 +18745,7 @@
    "deadline": "2027-01-16",
    "applied_date": "",
    "match_pct": 75,
-   "cv_listo": false,
+   "cv_listo": true,
    "etapa": "pendiente",
    "motivo": ""
   },
@@ -24128,7 +24128,7 @@
    "first_seen": "2026-12-12",
    "date_posted": "2026-11-18",
    "fit": "high",
-   "status": "nueva",
+   "status": "evaluada",
    "salary": "",
    "category": "datos-bi",
    "source": "Empleos con propósito",
@@ -24136,7 +24136,7 @@
    "deadline": "",
    "applied_date": "",
    "match_pct": 86,
-   "cv_listo": false,
+   "cv_listo": true,
    "etapa": "pendiente",
    "motivo": ""
   },
