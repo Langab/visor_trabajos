@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:08:11.533884+00:00",
+ "updated": "2026-12-12T01:11:20.153949+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -275,7 +275,7 @@
    "first_seen": "2026-12-11",
    "date_posted": "2026-12-11",
    "fit": "high",
-   "status": "cv_listo",
+   "status": "postulada",
    "salary": "$1.950.000",
    "category": "datos-bi",
    "source": "LinkedIn",
@@ -283,8 +283,8 @@
    "deadline": "2026-12-20",
    "applied_date": "",
    "match_pct": null,
-   "cv_listo": true,
-   "etapa": "pendiente",
+   "cv_listo": false,
+   "etapa": "postulada",
    "motivo": ""
   },
   {
@@ -2145,15 +2145,15 @@
    "first_seen": "2026-12-11",
    "date_posted": "2026-12-11",
    "fit": "high",
-   "status": "nueva",
+   "status": "evaluada",
    "salary": "",
    "category": "datos-bi",
    "source": "LinkedIn",
    "modality": "no_especificado",
    "deadline": "",
    "applied_date": "",
-   "match_pct": 76,
-   "cv_listo": false,
+   "match_pct": 66,
+   "cv_listo": true,
    "etapa": "pendiente",
    "motivo": ""
   },
@@ -2497,15 +2497,15 @@
    "first_seen": "2026-12-11",
    "date_posted": "2026-12-11",
    "fit": "high",
-   "status": "nueva",
+   "status": "cv_listo",
    "salary": "$4.006.458 bruta promedio",
    "category": "datos-bi",
    "source": "Empleos Públicos",
    "modality": "no_especificado",
    "deadline": "2026-12-17",
    "applied_date": "",
-   "match_pct": 80,
-   "cv_listo": false,
+   "match_pct": 78,
+   "cv_listo": true,
    "etapa": "pendiente",
    "motivo": ""
   },
@@ -41149,6 +41149,15 @@
  "postulaciones": [
   {
    "etapa": "sin_respuesta",
+   "empresa": "Gobierno de Santiago (DIDESOH)",
+   "cargo": "Estadístico/a y Analista de Datos, Fondo Comunidad Activa",
+   "fecha": "2026-12-11",
+   "canal": "Formulario web",
+   "detalle": "Recepción confirmada por el formulario. Si avanza, escriben por correo.",
+   "url": "https://es.linkedin.com/posts/gobiernodesantiago_buscamos-estad%C3%ADsticoa-y-analista-de-activity-7537211949147643904-NoX6"
+  },
+  {
+   "etapa": "sin_respuesta",
    "empresa": "Universidad Alberto Hurtado (Fondecyt de Iniciación)",
    "cargo": "Asistente de investigación 2027, música urbana",
    "fecha": "2026-12-10",
@@ -41171,7 +41180,7 @@
    "cargo": "Analista de Datos (Marketing y Comunicaciones del DCS y UEjecutivos)",
    "fecha": "2026-12-10",
    "canal": "Portal Concurso Externo UChile (trabajando.cl)",
-   "detalle": "Postulada el 10-12 con CV y carta. El portal anuncia una evaluación en línea por correo.",
+   "detalle": "Postulada el 10-12 con CV y carta. El portal avisó el 10-12 que el reclutador está revisando el currículum.",
    "url": "https://externouchile.trabajando.cl/trabajo/6158649-analista-de-datos"
   },
   {
@@ -44294,19 +44303,13 @@
  ],
  "reporte": {
   "fecha": "2026-12-11",
-  "resumen": "101 avisos nuevos en LinkedIn, uno que calza en Empleos Públicos y 522 publicaciones del muro, con 32 filas de oportunidades. Lo mejor: Coordinador(a) de Investigación Social en la Subsecretaría de Evaluación Social, que cierra el 17-12. La postulación al Fondo Comunidad Activa está preparada y falta enviarla.",
+  "resumen": "101 avisos nuevos en LinkedIn, uno que calza en Empleos Públicos y 522 publicaciones del muro, con 32 filas de oportunidades. Lo mejor: Coordinador(a) de Investigación Social en la Subsecretaría de Evaluación Social, que cierra el 17-12. La postulación al Fondo Comunidad Activa ya fue enviada.",
   "prioridades": [
    {
     "id": "https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=144807&c=0&j=0&tipo=convpostularavisoTrabajo",
     "url": "https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=144807&c=0&j=0&tipo=convpostularavisoTrabajo",
     "titulo": "Coordinador(a) de Investigación Social · Subsecretaría de Evaluación Social",
     "porque": "Pide Sociología y experiencia en encuestas sociales, con R o Stata; cierra el 17-12."
-   },
-   {
-    "id": "https://docs.google.com/forms/d/e/1FAIpQLScbiKZHjc2XShvgp-XBeCDOgDYNCfIe0Oh9vs5I3UxQrtcIDg/viewform",
-    "url": "https://docs.google.com/forms/d/e/1FAIpQLScbiKZHjc2XShvgp-XBeCDOgDYNCfIe0Oh9vs5I3UxQrtcIDg/viewform",
-    "titulo": "Estadístico/a y Analista de Datos · Fondo Comunidad Activa",
-    "porque": "Indicadores, tableros y diccionario de datos de un fondo público; cierra el 20-12."
    },
    {
     "id": "https://www.linkedin.com/jobs/view/4489737918",
