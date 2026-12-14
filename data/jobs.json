@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T12:39:20.853334+00:00",
+ "updated": "2026-12-14T13:27:08.468116+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -24128,7 +24128,7 @@
    "first_seen": "2026-12-12",
    "date_posted": "2026-11-18",
    "fit": "high",
-   "status": "evaluada",
+   "status": "postulada",
    "salary": "",
    "category": "datos-bi",
    "source": "Empleos con propósito",
@@ -24136,8 +24136,8 @@
    "deadline": "",
    "applied_date": "",
    "match_pct": 86,
-   "cv_listo": true,
-   "etapa": "pendiente",
+   "cv_listo": false,
+   "etapa": "postulada",
    "motivo": ""
   },
   {
@@ -46230,6 +46230,15 @@
   }
  ],
  "postulaciones": [
+  {
+   "etapa": "sin_respuesta",
+   "empresa": "Pontificia Universidad Católica de Chile (PENTA UC)",
+   "cargo": "Coordinador/a de Admisión y Análisis",
+   "fecha": "2026-12-14",
+   "canal": "Laborum",
+   "detalle": "Postulada el 14-12; el portal la muestra como CV enviado.",
+   "url": "https://www.laborum.cl/empleos/coordinador-a-de-admision-y-analisis-centro-de-estudios-y-desarrollo-de-talentos-penta-uc--1118667467.html"
+  },
   {
    "etapa": "sin_respuesta",
    "empresa": "Pontificia Universidad Católica de Chile",
