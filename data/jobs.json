@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T12:34:49.741857+00:00",
+ "updated": "2026-12-14T12:39:20.853334+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -18737,7 +18737,7 @@
    "first_seen": "2026-12-12",
    "date_posted": "2026-11-30",
    "fit": "high",
-   "status": "evaluada",
+   "status": "postulada",
    "salary": "",
    "category": "datos-bi",
    "source": "Empleos con propósito",
@@ -18745,8 +18745,8 @@
    "deadline": "2027-01-16",
    "applied_date": "",
    "match_pct": 75,
-   "cv_listo": true,
-   "etapa": "pendiente",
+   "cv_listo": false,
+   "etapa": "postulada",
    "motivo": ""
   },
   {
@@ -46238,6 +46238,15 @@
    "canal": "Portal Buk UC",
    "detalle": "Postulada el 14-12; recepción confirmada por el portal.",
    "url": "https://uc.buk.cl/s/cXMCozibwB7oV8Yi"
+  },
+  {
+   "etapa": "sin_respuesta",
+   "empresa": "Universidad Andrés Bello",
+   "cargo": "Analista de Datos y Business Intelligence (BI)",
+   "fecha": "2026-12-14",
+   "canal": "trabajando.cl (portal UNAB)",
+   "detalle": "Postulada el 14-12; el portal la muestra como vista.",
+   "url": "https://unab.trabajando.cl/trabajo/6150705-analista-de-datos-y-business-intelligence-bi"
   },
   {
    "etapa": "sin_respuesta",
