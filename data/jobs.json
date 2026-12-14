@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:37:03.087685+00:00",
+ "updated": "2026-12-14T12:34:49.741857+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -693,7 +693,7 @@
    "first_seen": "2026-12-12",
    "date_posted": "",
    "fit": "high",
-   "status": "evaluada",
+   "status": "postulada",
    "salary": "",
    "category": "datos-bi",
    "source": "Empleos con propósito",
@@ -701,8 +701,8 @@
    "deadline": "",
    "applied_date": "",
    "match_pct": 72,
-   "cv_listo": true,
-   "etapa": "pendiente",
+   "cv_listo": false,
+   "etapa": "postulada",
    "motivo": ""
   },
   {
@@ -17954,8 +17954,8 @@
    "applied_date": "",
    "match_pct": 50,
    "cv_listo": false,
-   "etapa": "pendiente",
-   "motivo": ""
+   "etapa": "caducada",
+   "motivo": "Plazo vencido el 13-12-2026"
   },
   {
    "id": "https://www.linkedin.com/jobs/view/4494530811",
@@ -31221,8 +31221,8 @@
    "applied_date": "",
    "match_pct": null,
    "cv_listo": false,
-   "etapa": "pendiente",
-   "motivo": ""
+   "etapa": "caducada",
+   "motivo": "Más de 45 días publicada, sin plazo"
   },
   {
    "id": "https://www.linkedin.com/jobs/view/4483061083",
@@ -31243,8 +31243,8 @@
    "applied_date": "",
    "match_pct": 68,
    "cv_listo": false,
-   "etapa": "pendiente",
-   "motivo": ""
+   "etapa": "caducada",
+   "motivo": "Más de 45 días publicada, sin plazo"
   },
   {
    "id": "https://www.linkedin.com/jobs/view/4483047415",
@@ -31265,8 +31265,8 @@
    "applied_date": "",
    "match_pct": null,
    "cv_listo": false,
-   "etapa": "pendiente",
-   "motivo": ""
+   "etapa": "caducada",
+   "motivo": "Más de 45 días publicada, sin plazo"
   },
   {
    "id": "https://www.linkedin.com/jobs/view/4484542070",
@@ -31331,8 +31331,8 @@
    "applied_date": "",
    "match_pct": null,
    "cv_listo": false,
-   "etapa": "pendiente",
-   "motivo": ""
+   "etapa": "caducada",
+   "motivo": "Más de 45 días publicada, sin plazo"
   },
   {
    "id": "mailto:Osvaldo.mejias@IPCHILE.cl#analista-desarrollo-curricular",
@@ -31353,8 +31353,8 @@
    "applied_date": "",
    "match_pct": null,
    "cv_listo": false,
-   "etapa": "pendiente",
-   "motivo": ""
+   "etapa": "caducada",
+   "motivo": "Más de 45 días publicada, sin plazo"
   },
   {
    "id": "https://www.linkedin.com/jobs/view/4485257065",
@@ -31397,8 +31397,8 @@
    "applied_date": "",
    "match_pct": 55,
    "cv_listo": false,
-   "etapa": "pendiente",
-   "motivo": ""
+   "etapa": "caducada",
+   "motivo": "Más de 45 días publicada, sin plazo"
   },
   {
    "id": "https://www.linkedin.com/jobs/view/4484977145",
@@ -46232,6 +46232,15 @@
  "postulaciones": [
   {
    "etapa": "sin_respuesta",
+   "empresa": "Pontificia Universidad Católica de Chile",
+   "cargo": "Analista de Desarrollo, Dirección de Planificación y Desarrollo",
+   "fecha": "2026-12-14",
+   "canal": "Portal Buk UC",
+   "detalle": "Postulada el 14-12; recepción confirmada por el portal.",
+   "url": "https://uc.buk.cl/s/cXMCozibwB7oV8Yi"
+  },
+  {
+   "etapa": "sin_respuesta",
    "empresa": "Subsecretaría de Evaluación Social",
    "cargo": "Coordinador(a) de Investigación Social",
    "fecha": "2026-12-12",
@@ -46573,12 +46582,12 @@
    "url": "https://www.linkedin.com/jobs/view/4460148934"
   },
   {
-   "etapa": "sin_respuesta",
+   "etapa": "cerrada",
    "empresa": "Subsecretaría de Evaluación Social",
    "cargo": "Jefatura de Departamento de Análisis de la Realidad Social",
    "fecha": "2026-08-25",
    "canal": "Empleos Públicos",
-   "detalle": "Sin resultado publicado en el portal.",
+   "detalle": "Concurso declarado desierto (12-12).",
    "url": ""
   },
   {
