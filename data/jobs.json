@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:52:06.029260+00:00",
+ "updated": "2026-12-15T17:01:34.831257+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -51273,7 +51273,7 @@
     "first_seen": "2026-12-15",
     "date_posted": "2026-12-14",
     "fit": "medium",
-    "status": "nueva",
+    "status": "cv_listo",
     "salary": "",
     "category": "investigacion",
     "source": "LinkedIn",
@@ -51281,7 +51281,7 @@
     "deadline": "",
     "applied_date": "",
     "match_pct": 65,
-    "cv_listo": false,
+    "cv_listo": true,
     "country": "México",
     "remote_from_chile": null,
     "idiomas": "",
@@ -51532,7 +51532,7 @@
     "city": "Ciudad de México",
     "first_seen": "2026-12-15",
     "date_posted": "2026-12-11",
-    "fit": "high",
+    "fit": "low",
     "status": "nueva",
     "salary": "500.000 MXN anuales (37.000 MXN/mes, 13,5 meses)",
     "category": "investigacion",
@@ -51540,12 +51540,12 @@
     "modality": "remoto",
     "deadline": "",
     "applied_date": "",
-    "match_pct": 72,
+    "match_pct": 45,
     "cv_listo": false,
     "country": "México",
     "remote_from_chile": false,
     "idiomas": "",
-    "visa": "No menciona",
+    "visa": "Exige permiso de trabajo vigente",
     "etapa": "pendiente",
     "motivo": ""
    },
@@ -51819,15 +51819,15 @@
     "first_seen": "2026-12-15",
     "date_posted": "2026-12-09",
     "fit": "high",
-    "status": "nueva",
+    "status": "cv_listo",
     "salary": "",
     "category": "datos-bi",
     "source": "LinkedIn",
     "modality": "hibrido",
     "deadline": "",
     "applied_date": "",
-    "match_pct": 75,
-    "cv_listo": false,
+    "match_pct": 70,
+    "cv_listo": true,
     "country": "Colombia",
     "remote_from_chile": false,
     "idiomas": "",
@@ -52157,12 +52157,12 @@
     "first_seen": "2026-12-15",
     "date_posted": "2026-12-07",
     "fit": "medium",
-    "status": "nueva",
+    "status": "cerrada",
     "salary": "Honorarios por día (oferta financiera)",
     "category": "investigacion",
     "source": "LinkedIn",
     "modality": "no_especificado",
-    "deadline": "",
+    "deadline": "2026-11-06",
     "applied_date": "",
     "match_pct": 55,
     "cv_listo": false,
@@ -52170,8 +52170,8 @@
     "remote_from_chile": null,
     "idiomas": "",
     "visa": "No menciona",
-    "etapa": "pendiente",
-    "motivo": ""
+    "etapa": "caducada",
+    "motivo": "Marcada como cerrada"
    },
    {
     "id": "li:4498988171",
@@ -52443,15 +52443,15 @@
     "first_seen": "2026-12-15",
     "date_posted": "2026-12-01",
     "fit": "high",
-    "status": "nueva",
+    "status": "cv_listo",
     "salary": "Por definir + prestaciones",
     "category": "investigacion",
     "source": "LinkedIn",
     "modality": "hibrido",
     "deadline": "",
     "applied_date": "",
-    "match_pct": 65,
-    "cv_listo": false,
+    "match_pct": 60,
+    "cv_listo": true,
     "country": "Colombia",
     "remote_from_chile": false,
     "idiomas": "",
@@ -53189,7 +53189,48 @@
    }
   ],
   "postulaciones": [],
-  "reporte": null,
-  "permisos": []
+  "reporte": {
+   "fecha": "2026-12-15",
+   "prioridades": [
+    {
+     "id": "li:4501246416",
+     "porque": "Encuestas, opinión pública y publicaciones: el centro de su trabajo en el CEP y el INE."
+    },
+    {
+     "id": "li:4496723967",
+     "porque": "Monitoreo de programas sociales con indicadores, como en el PACE y el SLEP."
+    },
+    {
+     "id": "li:4499397327",
+     "porque": "Power BI, KPIs y reportes automáticos: cumple todos los requisitos excluyentes."
+    }
+   ]
+  },
+  "permisos": [
+   {
+    "pais": "Argentina",
+    "permiso": "Residencia Mercosur: se pide sin oferta de trabajo y permite trabajar."
+   },
+   {
+    "pais": "Brasil",
+    "permiso": "Residencia Mercosur ante la Policía Federal. Casi todas las ofertas piden portugués."
+   },
+   {
+    "pais": "Colombia",
+    "permiso": "Visa M de trabajador, patrocinada por la empresa. La visa Mercosur para chilenos está por confirmar."
+   },
+   {
+    "pais": "México",
+    "permiso": "La empresa debe estar inscrita ante el INM y tramitar la visa con permiso para trabajar."
+   },
+   {
+    "pais": "España",
+    "permiso": "Permiso patrocinado por la empresa. El de alta cualificación exige un sueldo de unos 41.000 € brutos al año."
+   },
+   {
+    "pais": "Remoto",
+    "permiso": "Desde Chile, con factura de exportación, boleta de honorarios o una empresa que contrata por el empleador (EOR)."
+   }
+  ]
  }
 }
