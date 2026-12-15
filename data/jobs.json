@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:50:30.440494+00:00",
+ "updated": "2026-12-15T16:52:06.029260+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -50816,7 +50816,7 @@
     "cv_listo": false,
     "country": "Brasil",
     "remote_from_chile": false,
-    "idiomas": "Portugués (no menciona español ni inglés)",
+    "idiomas": "Portugués",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -50842,7 +50842,7 @@
     "cv_listo": false,
     "country": "Brasil",
     "remote_from_chile": null,
-    "idiomas": "Inglés intermedio o superior",
+    "idiomas": "",
     "visa": "Exige permiso de trabajo vigente",
     "etapa": "pendiente",
     "motivo": ""
@@ -50868,7 +50868,7 @@
     "cv_listo": false,
     "country": "Brasil",
     "remote_from_chile": null,
-    "idiomas": "Español intermedio (según buscador)",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -50920,7 +50920,7 @@
     "cv_listo": false,
     "country": "Colombia",
     "remote_from_chile": false,
-    "idiomas": "No leído",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -50946,7 +50946,7 @@
     "cv_listo": false,
     "country": "España",
     "remote_from_chile": false,
-    "idiomas": "No especifica",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -50972,7 +50972,7 @@
     "cv_listo": false,
     "country": "España",
     "remote_from_chile": null,
-    "idiomas": "Inglés y español fluidos",
+    "idiomas": "Inglés avanzado",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -50998,7 +50998,7 @@
     "cv_listo": false,
     "country": "España",
     "remote_from_chile": null,
-    "idiomas": "No leído",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51024,7 +51024,7 @@
     "cv_listo": false,
     "country": "México",
     "remote_from_chile": false,
-    "idiomas": "Inglés para stakeholders globales",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51050,7 +51050,7 @@
     "cv_listo": false,
     "country": "México",
     "remote_from_chile": null,
-    "idiomas": "Inglés excelente escrito y verbal (equipo de EE.UU.)",
+    "idiomas": "Inglés avanzado",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51076,7 +51076,7 @@
     "cv_listo": false,
     "country": "Remoto",
     "remote_from_chile": null,
-    "idiomas": "Inglés, español",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51102,7 +51102,7 @@
     "cv_listo": false,
     "country": "Remoto",
     "remote_from_chile": null,
-    "idiomas": "Inglés",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51128,7 +51128,7 @@
     "cv_listo": false,
     "country": "Remoto",
     "remote_from_chile": true,
-    "idiomas": "Inglés, español",
+    "idiomas": "",
     "visa": "Por verificar",
     "etapa": "pendiente",
     "motivo": ""
@@ -51180,7 +51180,7 @@
     "cv_listo": false,
     "country": "Colombia",
     "remote_from_chile": false,
-    "idiomas": "No menciona",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51206,7 +51206,7 @@
     "cv_listo": false,
     "country": "Colombia",
     "remote_from_chile": null,
-    "idiomas": "No leído (probable inglés)",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51232,7 +51232,7 @@
     "cv_listo": false,
     "country": "España",
     "remote_from_chile": false,
-    "idiomas": "No especifica",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51258,7 +51258,7 @@
     "cv_listo": false,
     "country": "España",
     "remote_from_chile": false,
-    "idiomas": "No especifica",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51284,7 +51284,7 @@
     "cv_listo": false,
     "country": "México",
     "remote_from_chile": null,
-    "idiomas": "Excelente redacción en español; inglés intermedio",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51310,7 +51310,7 @@
     "cv_listo": false,
     "country": "México",
     "remote_from_chile": false,
-    "idiomas": "Español",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51336,7 +51336,7 @@
     "cv_listo": false,
     "country": "Argentina",
     "remote_from_chile": false,
-    "idiomas": "Inglés (horario US Central, cliente norteamericano)",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51362,7 +51362,7 @@
     "cv_listo": false,
     "country": "España",
     "remote_from_chile": null,
-    "idiomas": "No leído",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51388,7 +51388,7 @@
     "cv_listo": false,
     "country": "Brasil",
     "remote_from_chile": false,
-    "idiomas": "Español fluido deseable (aviso en portugués)",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51414,7 +51414,7 @@
     "cv_listo": false,
     "country": "Brasil",
     "remote_from_chile": false,
-    "idiomas": "No leído completo (comunica con interlocutores globales)",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51440,7 +51440,7 @@
     "cv_listo": false,
     "country": "Brasil",
     "remote_from_chile": false,
-    "idiomas": "Portugués (canales de reclamo brasileños)",
+    "idiomas": "Portugués",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51466,7 +51466,7 @@
     "cv_listo": false,
     "country": "Brasil",
     "remote_from_chile": false,
-    "idiomas": "No leído; probablemente portugués",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51492,7 +51492,7 @@
     "cv_listo": false,
     "country": "Colombia",
     "remote_from_chile": false,
-    "idiomas": "Español; inglés avanzado valorado",
+    "idiomas": "Inglés avanzado",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51518,7 +51518,7 @@
     "cv_listo": false,
     "country": "España",
     "remote_from_chile": false,
-    "idiomas": "No especifica (probable catalán/castellano)",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51544,7 +51544,7 @@
     "cv_listo": false,
     "country": "México",
     "remote_from_chile": false,
-    "idiomas": "Equipo multinacional, reporta a Maine (EE.UU.); inglés implícito",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51570,7 +51570,7 @@
     "cv_listo": false,
     "country": "Brasil",
     "remote_from_chile": null,
-    "idiomas": "Inglés o español intermedio (aviso en portugués)",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51596,7 +51596,7 @@
     "cv_listo": false,
     "country": "Brasil",
     "remote_from_chile": false,
-    "idiomas": "Portugués (no menciona español)",
+    "idiomas": "Portugués",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51622,7 +51622,7 @@
     "cv_listo": false,
     "country": "Colombia",
     "remote_from_chile": false,
-    "idiomas": "No menciona",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51648,7 +51648,7 @@
     "cv_listo": false,
     "country": "España",
     "remote_from_chile": null,
-    "idiomas": "Español e inglés avanzados",
+    "idiomas": "Inglés avanzado",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51674,7 +51674,7 @@
     "cv_listo": false,
     "country": "México",
     "remote_from_chile": null,
-    "idiomas": "Español",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51700,7 +51700,7 @@
     "cv_listo": false,
     "country": "México",
     "remote_from_chile": null,
-    "idiomas": "Inglés intermedio-avanzado/avanzado",
+    "idiomas": "Inglés avanzado",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51752,7 +51752,7 @@
     "cv_listo": false,
     "country": "Honduras",
     "remote_from_chile": false,
-    "idiomas": "Español",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "descartada",
     "motivo": ""
@@ -51778,7 +51778,7 @@
     "cv_listo": false,
     "country": "Argentina",
     "remote_from_chile": null,
-    "idiomas": "Inglés (aviso en inglés, equipos globales)",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51804,7 +51804,7 @@
     "cv_listo": false,
     "country": "Argentina",
     "remote_from_chile": null,
-    "idiomas": "Inglés",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51830,7 +51830,7 @@
     "cv_listo": false,
     "country": "Colombia",
     "remote_from_chile": false,
-    "idiomas": "No menciona",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51856,7 +51856,7 @@
     "cv_listo": false,
     "country": "España",
     "remote_from_chile": false,
-    "idiomas": "Inglés B2 mínimo",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51882,7 +51882,7 @@
     "cv_listo": false,
     "country": "España",
     "remote_from_chile": false,
-    "idiomas": "No especifica",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51908,7 +51908,7 @@
     "cv_listo": false,
     "country": "Venezuela",
     "remote_from_chile": false,
-    "idiomas": "Español",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "descartada",
     "motivo": ""
@@ -51934,7 +51934,7 @@
     "cv_listo": false,
     "country": "Brasil",
     "remote_from_chile": null,
-    "idiomas": "Portugués (no lo habla)",
+    "idiomas": "Portugués",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51960,7 +51960,7 @@
     "cv_listo": false,
     "country": "Brasil",
     "remote_from_chile": false,
-    "idiomas": "Español fluido o avanzado (aviso en portugués)",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -51986,7 +51986,7 @@
     "cv_listo": false,
     "country": "Brasil",
     "remote_from_chile": false,
-    "idiomas": "Portugués (no menciona otros)",
+    "idiomas": "Portugués",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52012,7 +52012,7 @@
     "cv_listo": false,
     "country": "España",
     "remote_from_chile": null,
-    "idiomas": "No leído",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52038,7 +52038,7 @@
     "cv_listo": false,
     "country": "México",
     "remote_from_chile": null,
-    "idiomas": "No especifica",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52064,7 +52064,7 @@
     "cv_listo": false,
     "country": "Colombia",
     "remote_from_chile": false,
-    "idiomas": "No menciona",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52090,7 +52090,7 @@
     "cv_listo": false,
     "country": "México",
     "remote_from_chile": null,
-    "idiomas": "Inglés de trabajo con equipos globales",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52116,7 +52116,7 @@
     "cv_listo": false,
     "country": "México",
     "remote_from_chile": null,
-    "idiomas": "Inglés avanzado C1",
+    "idiomas": "Inglés avanzado",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52142,7 +52142,7 @@
     "cv_listo": false,
     "country": "México",
     "remote_from_chile": null,
-    "idiomas": "Español; aviso no detalla inglés",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52168,7 +52168,7 @@
     "cv_listo": false,
     "country": "Remoto",
     "remote_from_chile": null,
-    "idiomas": "Español",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52194,7 +52194,7 @@
     "cv_listo": false,
     "country": "México",
     "remote_from_chile": null,
-    "idiomas": "Inglés avanzado habitual en BairesDev",
+    "idiomas": "Inglés avanzado",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52220,7 +52220,7 @@
     "cv_listo": false,
     "country": "Argentina",
     "remote_from_chile": false,
-    "idiomas": "No leído completo",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52246,7 +52246,7 @@
     "cv_listo": false,
     "country": "Brasil",
     "remote_from_chile": false,
-    "idiomas": "Español y portugués nativo/fluido, inglés fluido; postulación solo en inglés",
+    "idiomas": "Portugués · Inglés avanzado",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52272,7 +52272,7 @@
     "cv_listo": false,
     "country": "Colombia",
     "remote_from_chile": false,
-    "idiomas": "No menciona",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52298,7 +52298,7 @@
     "cv_listo": false,
     "country": "Colombia",
     "remote_from_chile": false,
-    "idiomas": "No leído",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52324,7 +52324,7 @@
     "cv_listo": false,
     "country": "Argentina",
     "remote_from_chile": false,
-    "idiomas": "No especifica",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52350,7 +52350,7 @@
     "cv_listo": false,
     "country": "Argentina",
     "remote_from_chile": null,
-    "idiomas": "Inglés probable (rol regional)",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52376,7 +52376,7 @@
     "cv_listo": false,
     "country": "Argentina",
     "remote_from_chile": null,
-    "idiomas": "Inglés B2+",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52402,7 +52402,7 @@
     "cv_listo": false,
     "country": "España",
     "remote_from_chile": false,
-    "idiomas": "Catalán y castellano C1, inglés B2",
+    "idiomas": "Catalán",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52454,7 +52454,7 @@
     "cv_listo": false,
     "country": "Colombia",
     "remote_from_chile": false,
-    "idiomas": "No menciona",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52480,7 +52480,7 @@
     "cv_listo": false,
     "country": "Remoto",
     "remote_from_chile": true,
-    "idiomas": "Inglés (nivel alto, entrevistas)",
+    "idiomas": "",
     "visa": "No aplica (remoto)",
     "etapa": "pendiente",
     "motivo": ""
@@ -52506,7 +52506,7 @@
     "cv_listo": false,
     "country": "Argentina",
     "remote_from_chile": null,
-    "idiomas": "Inglés (equipos globales)",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52532,7 +52532,7 @@
     "cv_listo": false,
     "country": "Argentina",
     "remote_from_chile": null,
-    "idiomas": "Probablemente inglés (equipos regionales)",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52558,7 +52558,7 @@
     "cv_listo": false,
     "country": "Argentina",
     "remote_from_chile": null,
-    "idiomas": "No especifica",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52584,7 +52584,7 @@
     "cv_listo": false,
     "country": "Colombia",
     "remote_from_chile": false,
-    "idiomas": "No menciona",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52610,7 +52610,7 @@
     "cv_listo": false,
     "country": "Colombia",
     "remote_from_chile": false,
-    "idiomas": "No leído (probable inglés requerido)",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52636,7 +52636,7 @@
     "cv_listo": false,
     "country": "México",
     "remote_from_chile": false,
-    "idiomas": "Inglés fuerte",
+    "idiomas": "Inglés avanzado",
     "visa": "Exige permiso de trabajo vigente",
     "etapa": "pendiente",
     "motivo": ""
@@ -52688,7 +52688,7 @@
     "cv_listo": false,
     "country": "Argentina",
     "remote_from_chile": null,
-    "idiomas": "Inglés (aviso en inglés)",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52714,7 +52714,7 @@
     "cv_listo": false,
     "country": "Argentina",
     "remote_from_chile": false,
-    "idiomas": "No especifica",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52740,7 +52740,7 @@
     "cv_listo": false,
     "country": "Honduras",
     "remote_from_chile": false,
-    "idiomas": "Español",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "descartada",
     "motivo": ""
@@ -52766,7 +52766,7 @@
     "cv_listo": false,
     "country": "Argentina",
     "remote_from_chile": null,
-    "idiomas": "No especifica",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52792,7 +52792,7 @@
     "cv_listo": false,
     "country": "Argentina",
     "remote_from_chile": null,
-    "idiomas": "No especifica",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52818,7 +52818,7 @@
     "cv_listo": false,
     "country": "Brasil",
     "remote_from_chile": false,
-    "idiomas": "No leído; probablemente portugués",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52844,7 +52844,7 @@
     "cv_listo": false,
     "country": "Colombia",
     "remote_from_chile": false,
-    "idiomas": "Español e inglés (inferido: reporta a regional, MEAL Handbook)",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52870,7 +52870,7 @@
     "cv_listo": false,
     "country": "España",
     "remote_from_chile": false,
-    "idiomas": "No especifica (aviso en catalán)",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52896,7 +52896,7 @@
     "cv_listo": false,
     "country": "Argentina",
     "remote_from_chile": null,
-    "idiomas": "No especifica",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52922,7 +52922,7 @@
     "cv_listo": false,
     "country": "España",
     "remote_from_chile": false,
-    "idiomas": "No especifica",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52948,7 +52948,7 @@
     "cv_listo": false,
     "country": "España",
     "remote_from_chile": false,
-    "idiomas": "No especifica",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -52974,7 +52974,7 @@
     "cv_listo": false,
     "country": "Colombia",
     "remote_from_chile": false,
-    "idiomas": "No menciona",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -53000,7 +53000,7 @@
     "cv_listo": false,
     "country": "Argentina",
     "remote_from_chile": null,
-    "idiomas": "No especifica",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -53015,7 +53015,7 @@
     "first_seen": "2026-12-15",
     "date_posted": "2026-11-18",
     "fit": "low",
-    "status": "nueva",
+    "status": "descartada",
     "salary": "",
     "category": "investigacion",
     "source": "LinkedIn",
@@ -53026,9 +53026,9 @@
     "cv_listo": false,
     "country": "Remoto",
     "remote_from_chile": false,
-    "idiomas": "Español, inglés",
+    "idiomas": "",
     "visa": "No menciona",
-    "etapa": "pendiente",
+    "etapa": "descartada",
     "motivo": ""
    },
    {
@@ -53052,7 +53052,7 @@
     "cv_listo": false,
     "country": "Argentina",
     "remote_from_chile": null,
-    "idiomas": "No especifica",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -53078,7 +53078,7 @@
     "cv_listo": false,
     "country": "Argentina",
     "remote_from_chile": false,
-    "idiomas": "No especifica",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -53104,7 +53104,7 @@
     "cv_listo": false,
     "country": "Remoto",
     "remote_from_chile": null,
-    "idiomas": "Inglés",
+    "idiomas": "",
     "visa": "No aplica (remoto)",
     "etapa": "pendiente",
     "motivo": ""
@@ -53130,7 +53130,7 @@
     "cv_listo": false,
     "country": "Argentina",
     "remote_from_chile": true,
-    "idiomas": "Español",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -53156,7 +53156,7 @@
     "cv_listo": false,
     "country": "España",
     "remote_from_chile": false,
-    "idiomas": "No especifica",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "pendiente",
     "motivo": ""
@@ -53182,7 +53182,7 @@
     "cv_listo": false,
     "country": "Colombia",
     "remote_from_chile": false,
-    "idiomas": "No leído",
+    "idiomas": "",
     "visa": "No menciona",
     "etapa": "caducada",
     "motivo": "Más de 45 días publicada, sin plazo"

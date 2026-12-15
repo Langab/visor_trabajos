@@ -46,15 +46,17 @@ h1{font:600 24px/1.1 var(--pixel);margin:0}
 
 /* Pestañas: el camino de una oferta */
 .nav{position:sticky;top:0;z-index:5;background:var(--fondo);border-bottom:1px solid var(--linea)}
-.nav ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;margin:0;padding:0}
+.nav ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.25fr);list-style:none;margin:0;padding:0}
+/* Internacional va aparte del camino de una oferta: separador en vez de flecha */
+.nav li.aparte{box-shadow:inset 2px 0 0 var(--linea)}
 .nav li{position:relative}
-.nav a{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:0 6px;min-height:64px;padding:8px 8px 4px;
+.nav a{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:0 6px;min-height:64px;padding:8px 2px 4px;
   text-decoration:none;color:var(--suave);border-bottom:4px solid transparent;text-align:center}
 .nav a:hover{color:var(--tinta);background:var(--superficie)}
 .nav a[aria-current=page]{color:var(--tinta);border-bottom-color:var(--vino)}
 .nav .pix{width:20px;height:20px}
 .nav .cifra{font:600 21px/1 var(--texto);font-variant-numeric:tabular-nums}
-.nav .nombre{flex-basis:100%;font:500 15px/1.15 var(--pixel)}
+.nav .nombre{flex-basis:100%;font:500 14px/1.15 var(--pixel);overflow-wrap:normal}
 .nav a[aria-current=page] .nombre{font-weight:600}
 .nav .paso{position:absolute;left:-8px;top:50%;margin-top:-10px;color:var(--piedra)}
 
@@ -96,6 +98,23 @@ input[type=search],select{font:400 16px var(--texto);color:var(--tinta);backgrou
 .conteo{display:flex;align-items:center;gap:10px;min-height:32px;margin-bottom:4px}
 .estado{font-size:14px;color:var(--suave)}
 .conteo button{min-height:44px;padding:0 4px}
+
+/* Internacional: sub-pestañas, países y permisos */
+.segmento{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:6px 0 16px;border:2px solid var(--tinta);border-radius:2px}
+.segmento a{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:0 6px;min-height:48px;padding:4px 6px;
+  text-decoration:none;color:var(--tinta);font:500 15px/1.15 var(--pixel);text-align:center}
+.segmento a+a{box-shadow:inset 2px 0 0 var(--tinta)}
+.segmento a:hover{background:var(--superficie)}
+.segmento a[aria-current=page]{background:var(--tinta);color:var(--fondo)}
+.segmento .n{font:600 15px var(--texto);font-variant-numeric:tabular-nums}
+.paises{border:0;margin:0 0 8px;padding:0;min-width:0}
+.paises legend{font-size:14px;color:var(--suave);padding:0;margin-bottom:4px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{padding:0 12px;gap:6px}
+.chips button .n{color:var(--suave);font-variant-numeric:tabular-nums}
+.chips button[aria-pressed=true]{background:var(--tinta);border-color:var(--tinta);color:var(--fondo)}
+.chips button[aria-pressed=true] .n{color:inherit}
+.sello.visa{color:var(--bosque);box-shadow:inset 0 0 0 1px var(--bosque)}
 
 /* Grupos */
 .grupo{margin-top:18px}
@@ -183,6 +202,7 @@ button.leve:hover{color:var(--tinta);background:transparent;border-color:transpa
   .marca .pix{width:32px;height:32px}
   .nav a{gap:8px;padding:10px 4px 6px;min-height:60px}
   .nav .nombre{flex-basis:auto;font-size:18px}
+  .segmento a{font-size:17px}
   .nav .cifra{font-size:24px}
   .nav .paso{left:-8px}
   .destacadas{padding:16px 20px 4px}
@@ -306,6 +326,7 @@ libro:["................","..xxxxxxxxxxxx..","..xrrrrrrrrrrx..","..xrrgggggrrrx.
 corona:["................","................","................",".g.....gg.....g.",".gg...gggg...gg.",".ggg.gggggg.ggg.",".gggggggggggggg.",".ggrggggggggrgg.",".gggggggggggggg.",".gggggggggggggg.",".xxxxxxxxxxxxxx.","................","................","................","................","................"],
 flecha:["................","................",".....cc.........",".....ccc........","......ccc.......",".......ccc......","........ccc.....",".........cc.....","........ccc.....",".......ccc......","......ccc.......",".....ccc........",".....cc.........","................","................","................"],
 externo:["................","................",".....ccccccccc..",".....ccccccccc..","...........ccc..","..........cccc..",".........ccccc..","........ccc.cc..",".......ccc..cc..","......ccc...cc..",".....ccc........","....ccc.........","...ccc..........","..ccc...........","................","................"],
+barco:["................",".......x........",".......xx.......",".......xPx......",".......xPPx.....",".......xPPPx....",".......xPPPPx...",".......xPPPPPx..",".......xxxxxxxx.",".......x........",".xxxxxxxxxxxxxx.","..xrrrrrrrrrrx..","...xxxxxxxxxx...","................",".ii...ii...ii...","i..iii..iii..ii."],
 check:["................","................","............cc..","...........ccc..","..........ccc...",".........ccc....","..cc....ccc.....","..ccc..ccc......","...cccccc.......","....cccc........",".....cc.........","................","................","................","................","................"],
 };
 const icono = (nombre,clase="") => {
@@ -374,13 +395,15 @@ document.addEventListener("error",e=>{
 },true);
 
 /* Estado */
-let DATOS=null, jobs=[], postulaciones=[];
+let DATOS=null, jobs=[], postulaciones=[], INT={jobs:[],postulaciones:[],reporte:null,permisos:[]};
 let marcadas=store.get("visor_marcadas",{}), cerradas=store.get("visor_cerradas",{});
-const filtros={q:"",area:"",orden:"calce",nuevas:false,qP:"",canal:"",qR:"",verR:50};
+const filtros={q:"",area:"",orden:"calce",nuevas:false,qP:"",canal:"",qR:"",verR:50,qI:"",pais:"",modo:"",ordenI:"calce"};
 const abiertos=new Set();
-let ultimaFecha="";
+let ultimaFecha="", ultimaFechaInt="";
 
-const esNueva=j=>j.first_seen===ultimaFecha;
+/* Las ofertas internacionales traen país; las de Chile no. */
+const esInt=j=>"country" in j;
+const esNueva=j=>j.first_seen===(esInt(j)?ultimaFechaInt:ultimaFecha);
 const pendientes=()=>jobs.filter(j=>j.etapa==="pendiente"&&!marcadas[j.id]&&!cerradas[j.id]&&!vencio(j));
 const sinRespuesta=()=>postulaciones.filter(p=>p.etapa==="sin_respuesta");
 const enProceso=()=>postulaciones.filter(p=>p.etapa==="proceso");
@@ -390,21 +413,39 @@ const porId=id=>jobs.find(j=>j.id===id);
 /* Una marca local deja de contar cuando la oferta ya pasó al registro. */
 const marcasVivas=mapa=>Object.entries(mapa).map(([id,f])=>[porId(id),f]).filter(([j])=>j&&j.etapa==="pendiente");
 const contiene=(q,...c)=>!q||quitarAcentos(c.join(" ")).includes(quitarAcentos(q));
-const hayFiltros=()=>vistaActual()==="postuladas"?!!(filtros.qP||filtros.canal):!!(filtros.q||filtros.area||filtros.nuevas);
+const hayFiltros=()=>{const v=vistaActual();return v==="internacional"?!!(filtros.qI||filtros.pais||filtros.modo):v==="postuladas"?!!(filtros.qP||filtros.canal):!!(filtros.q||filtros.area||filtros.nuevas);};
+
+/* Internacional: se registra aparte, con sus propias listas */
+const PAISES=["Colombia","México","Argentina","Brasil","España","Remoto"];
+const CHIP_PAIS={Colombia:"Bogotá",México:"Ciudad de México",Argentina:"Buenos Aires",Brasil:"São Paulo",España:"España",Remoto:"Remoto"};
+const pendientesInt=()=>INT.jobs.filter(j=>j.etapa==="pendiente"&&!marcadas[j.id]&&!cerradas[j.id]&&!vencio(j));
+const sinRespuestaInt=()=>INT.postulaciones.filter(p=>p.etapa==="sin_respuesta");
+const enProcesoInt=()=>INT.postulaciones.filter(p=>p.etapa==="proceso");
+const conResultadoInt=()=>INT.postulaciones.filter(p=>p.etapa==="cerrada");
+const caducadasInt=()=>INT.jobs.filter(j=>j.etapa==="caducada"||(j.etapa==="pendiente"&&vencio(j)&&!marcadas[j.id]&&!cerradas[j.id]));
+const porIdInt=id=>INT.jobs.find(j=>j.id===id);
+const marcasVivasInt=mapa=>Object.entries(mapa).map(([id,f])=>[porIdInt(id),f]).filter(([j])=>j&&j.etapa==="pendiente");
+const remotaDesdeChile=j=>j.remote_from_chile===true;
+const paisDe=j=>PAISES.includes(j.country)?j.country:(j.country?"Otros":"Remoto");
+const filtradasInt=()=>pendientesInt().filter(j=>contiene(filtros.qI,j.title,j.company,j.city,j.country)&&(!filtros.pais||paisDe(j)===filtros.pais)
+  &&(!filtros.modo||(filtros.modo==="remoto")===remotaDesdeChile(j)));
 
 /* Navegación */
-const VISTAS={pendientes:["Por postular","pergamino"],postuladas:["Postuladas","carta"],proceso:["En proceso","espadas"]};
-const vistaActual=()=>{const h=location.hash.slice(1);return (VISTAS[h]||h==="registro")?h:"pendientes";};
+const VISTAS={pendientes:["Por postular","pergamino"],postuladas:["Postuladas","carta"],proceso:["En proceso","espadas"],internacional:["Internacional","barco"]};
+const SUBINT={"":"Por postular",postuladas:"Postuladas",proceso:"En proceso"};
+const vistaActual=()=>{const h=location.hash.slice(1).split("/")[0];return (VISTAS[h]||h==="registro")?h:"pendientes";};
+const subInt=()=>{const s=location.hash.slice(1).split("/")[1]||"";return s in SUBINT?s:"";};
 function pintarNav(){
   const v=vistaActual();
-  const n={pendientes:pendientes().length,postuladas:sinRespuesta().length+marcasVivas(marcadas).length,proceso:enProceso().length};
+  const n={pendientes:pendientes().length,postuladas:sinRespuesta().length+marcasVivas(marcadas).length,proceso:enProceso().length,internacional:pendientesInt().length};
   document.getElementById("nav").innerHTML=Object.entries(VISTAS).map(([k,[t,ic]],i)=>
-    `<li>${i?`<span class="paso">${icono("flecha","ico")}</span>`:""}<a href="#${k}" ${v===k?'aria-current="page"':""}>${icono(ic)}<span class="cifra">${n[k]}</span><span class="nombre">${t}</span></a></li>`).join("");
+    `<li ${k==="internacional"?'class="aparte"':""}>${i&&k!=="internacional"?`<span class="paso">${icono("flecha","ico")}</span>`:""}<a href="#${k}" ${v===k?'aria-current="page"':""}>${icono(ic)}<span class="cifra">${n[k]}</span><span class="nombre">${t}</span></a></li>`).join("");
   const total=caducadas().length+conResultado().length+marcasVivas(cerradas).length;
   document.getElementById("pie").innerHTML=`<a href="#registro" ${v==="registro"?'aria-current="page"':""}>${icono("libro")}<span>Registro anterior (${total})<span class="aclara">Ofertas caducadas y resultados de postulaciones</span></span></a>`;
 }
 
 /* Tarjetas */
+const lugarDe=j=>{const c=j.city||"", p=j.country||""; if(p==="Remoto"||/^remot/i.test(c))return ""; return !c||c===p?p:quitarAcentos(c).includes(quitarAcentos(p))?c:`${c}, ${p}`;};
 const tituloHTML=(texto,url)=>`<h4 class="cargo">${url?`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(texto)}</a>`:esc(texto)}</h4>`;
 function sellosDe(j){
   const s=[], d=diasPlazo(j);
@@ -412,16 +453,21 @@ function sellosDe(j){
   if(cierraPronto(j))s.push(`<span class="sello urge">${d===0?"Cierra hoy":d===1?"Cierra mañana":`Cierra en ${d} días`}</span>`);
   if(j.cv_listo)s.push(`<span class="sello cv">CV listo</span>`);
   if(esNueva(j))s.push(`<span class="sello nueva">Nueva</span>`);
+  if(esInt(j)){const v=quitarAcentos(j.visa);
+    if(v.includes("patrocina"))s.push(`<span class="sello visa">Patrocina visa</span>`);
+    else if(v.includes("solo nacionales"))s.push(`<span class="sello ojo">Solo nacionales</span>`);
+    else if(v.includes("exige permiso"))s.push(`<span class="sello ojo">Pide permiso de trabajo</span>`);}
   return s.length?`<div class="sellos">${s.join("")}</div>`:"";
 }
 function tarjetaOferta(j,razon=""){
   const url=urlSegura(j.url), plazo=plazoDe(j), d=[];
   const nombre=esc(`${j.title}, ${j.company}`);
-  const modo=modalidadTxt(j.modality), comuna=comunaDe(j), renta=rentaTxt(j.salary), hace=haceTxt(j.first_seen);
+  const modo=esInt(j)&&remotaDesdeChile(j)?"Remoto desde Chile":modalidadTxt(j.modality), comuna=esInt(j)?lugarDe(j):comunaDe(j), renta=rentaTxt(j.salary), hace=haceTxt(j.first_seen);
   if(plazo&&!cierraPronto(j))d.push(`<span>Cierra el ${plazo.getDate()} ${MESES[plazo.getMonth()]}</span>`);
   if(modo)d.push(`<span>${modo}</span>`);
   if(comuna)d.push(`<span>${esc(comuna)}</span>`);
   if(renta)d.push(`<span class="renta">Renta: ${esc(renta)}</span>`);
+  if(esInt(j)&&j.idiomas&&/portugu|ingl|english|franc|catal/i.test(j.idiomas))d.push(`<span>Idiomas: ${esc(j.idiomas.length>60?j.idiomas.slice(0,57)+"…":j.idiomas)}</span>`);
   d.push(`<span>${esc(fuenteTxt(j.source))}${hace?` · vista ${hace}`:""}</span>`);
   return `<li class="tarjeta" data-card="${esc(j.id)}">${logoHTML(j.company)}<div class="cuerpo">${sellosDe(j)}
     ${tituloHTML(j.title,url)}<p class="empresa">${esc(j.company)}</p>
@@ -432,11 +478,11 @@ function tarjetaOferta(j,razon=""){
       <button type="button" class="leve" data-cerro="${esc(j.id)}" aria-label="Ya cerró: ${nombre}">Ya cerró</button></div></div></li>`;
 }
 function tarjetaPostulacion(p,conNovedad=false){
-  const hace=haceTxt(p.fecha);
+  const hace=haceTxt(p.fecha), canal=p.pais?`${p.pais} · ${p.canal}`:p.canal;
   return `<li class="tarjeta">${logoHTML(p.empresa)}<div class="cuerpo">
     ${tituloHTML(p.cargo,urlSegura(p.url))}<p class="empresa">${esc(p.empresa)}</p>
     ${p.detalle?(conNovedad?`<p class="novedad"><b>Última novedad:</b> ${esc(p.detalle)}</p>`:`<p class="detalle">${esc(p.detalle)}</p>`):""}
-    <p class="datos"><span>${esc(p.canal)}</span></p></div>
+    <p class="datos"><span>${esc(canal)}</span></p></div>
     <div class="lado"><p class="fecha"><b>${esc(fechaTxt(p.fecha))}</b>${esc(hace)}</p></div></li>`;
 }
 function tarjetaLocal(j,fecha,attr){
@@ -449,10 +495,10 @@ const plegado=(titulo,filas,clave,nota="")=>filas.length?`<details class="grupo 
 const vacioConLimpiar=texto=>`<div class="vacio"><p>${texto}</p><button type="button" data-limpiar="1">Limpiar filtros</button></div>`;
 
 /* Qué mirar primero: lo que destacó la última revisión y, si falta, CV listo, plazo y calce. */
-function destacadas(){
-  const abiertas=pendientes(), porIdAbierta=new Map(abiertas.map(j=>[j.id,j]));
+function destacadas(abiertas=pendientes(),reporte=DATOS.reporte){
+  const porIdAbierta=new Map(abiertas.map(j=>[j.id,j]));
   const elegidas=[];
-  (DATOS.reporte?.prioridades||[]).forEach(p=>{const j=porIdAbierta.get(p.id); if(j&&!elegidas.some(e=>e.j===j))elegidas.push({j,razon:sinPrivado(p.porque)||razonDe(j)});});
+  (reporte?.prioridades||[]).forEach(p=>{const j=porIdAbierta.get(p.id); if(j&&!elegidas.some(e=>e.j===j))elegidas.push({j,razon:sinPrivado(p.porque)||razonDe(j)});});
   const peso=j=>(j.cv_listo?100:0)+(cierraPronto(j)?50:0)+puntaje(j)+(esNueva(j)?10:0);
   abiertas.filter(j=>!elegidas.some(e=>e.j===j)&&(j.cv_listo||puntaje(j)>=60||(cierraPronto(j)&&puntaje(j)>=50)))
     .sort((a,b)=>peso(b)-peso(a)).forEach(j=>elegidas.push({j,razon:razonDe(j)}));
@@ -463,9 +509,9 @@ function razonDe(j){
   if(r.length===1&&/calce/.test(r[0]))return "Entre las de mejor calce.";
   const t=r.join(" y ")||"Entre las de mejor calce"; return t[0].toUpperCase()+t.slice(1)+".";
 }
-function cuerpoDestacadas(){
+function cuerpoDestacadas(abiertas,reporte){
   if(hayFiltros())return "";
-  const D=destacadas();
+  const D=destacadas(abiertas,reporte);
   if(!D.length)return "";
   return `<section class="destacadas"><div class="cab">${icono("corona")}<h3>Empieza por aquí</h3></div>
     <p class="sub">${D.length===1?"La que más conviene revisar hoy.":`Las ${D.length} que más conviene revisar hoy.`}</p>
@@ -482,13 +528,17 @@ function cuerpoPendientes(){
   const arriba=hayFiltros()?[]:destacadas().map(e=>e.j);
   const orden={calce:(a,b)=>puntaje(b)-puntaje(a)||(b.first_seen||"").localeCompare(a.first_seen||""),recientes:(a,b)=>(b.first_seen||"").localeCompare(a.first_seen||""),
     plazo:(a,b)=>(plazoDe(a)||9e15)-(plazoDe(b)||9e15)}[filtros.orden];
-  const L=todas.filter(j=>!arriba.includes(j)).sort(orden);
+  return gruposPorCalce(todas.filter(j=>!arriba.includes(j)).sort(orden));
+}
+const ORDENES={calce:(a,b)=>puntaje(b)-puntaje(a)||(b.first_seen||"").localeCompare(a.first_seen||""),recientes:(a,b)=>(b.first_seen||"").localeCompare(a.first_seen||""),
+  plazo:(a,b)=>(plazoDe(a)||9e15)-(plazoDe(b)||9e15)};
+function gruposPorCalce(L,pre=""){
   const listas=L.filter(j=>j.cv_listo), resto=L.filter(j=>!j.cv_listo);
   const fila=j=>tarjetaOferta(j);
   return grupo("Listas para enviar",listas.map(fila),"Con CV preparado. Solo falta enviarlas.")
     +grupo("Vale la pena mirar",resto.filter(j=>puntaje(j)>=60).map(fila),"Calce de 60 o más.")
-    +plegado("Otras abiertas",resto.filter(j=>puntaje(j)>=50&&puntaje(j)<60).map(fila),"medias")
-    +plegado("Calce bajo",resto.filter(j=>puntaje(j)<50).map(fila),"bajas","Probablemente no convienen, salvo que el tema te interese.");
+    +plegado("Otras abiertas",resto.filter(j=>puntaje(j)>=50&&puntaje(j)<60).map(fila),pre+"medias")
+    +plegado("Calce bajo",resto.filter(j=>puntaje(j)<50).map(fila),pre+"bajas","Probablemente no convienen, salvo que el tema te interese.");
 }
 const LEYENDA=`<details class="ayuda"><summary>${icono("flecha","ico giro")}¿Qué significa cada cosa?</summary><dl>
   <dt>Calce</dt><dd>Cuánto coincide la oferta con tu perfil. Con número, si ya se evaluó. Si no, una estimación: alto, medio o bajo.</dd>
@@ -503,7 +553,7 @@ function vistaPendientes(){
   return `<h2 tabindex="-1">Por postular</h2>
   <p class="intro">Abre la oferta, postula en su sitio y vuelve a marcarla con <b>Ya postulé</b>.</p>
   ${LEYENDA}
-  <div id="destacadas">${cuerpoDestacadas()}</div>
+  <div id="destacadas">${cuerpoDestacadas(pendientes(),DATOS.reporte)}</div>
   <form class="herramientas" onsubmit="return false">
     <label class="campo buscar">Buscar<input type="search" id="q" value="${esc(filtros.q)}" placeholder="Cargo o empresa"></label>
     <label class="campo">Área<select id="area"><option value="">Todas</option>${Object.entries(AREA).map(([k,v])=>`<option value="${k}" ${filtros.area===k?"selected":""}>${v}</option>`).join("")}</select></label>
@@ -540,6 +590,60 @@ function vistaProceso(){
   <h3 class="oculto">Procesos activos</h3>
   ${L.length?`<ul class="lista">${L.map(p=>tarjetaPostulacion(p,true)).join("")}</ul>`:`<p class="vacio">No hay procesos activos. Cuando te llamen a una entrevista o prueba, aparecerán aquí.</p>`}`;
 }
+function cuerpoInt(){
+  const sub=subInt();
+  if(sub==="proceso"){const L=enProcesoInt();
+    return L.length?`<ul class="lista">${L.map(p=>tarjetaPostulacion(p,true)).join("")}</ul>`:`<p class="vacio">No hay procesos internacionales activos. Cuando te llamen a una entrevista o prueba, aparecerán aquí.</p>`;}
+  if(sub==="postuladas"){
+    const L=sinRespuestaInt(), loc=marcasVivasInt(marcadas).map(([j,f])=>tarjetaLocal(j,f,"data-deshacer-post")), res=conResultadoInt().map(p=>tarjetaPostulacion(p));
+    if(!L.length&&!loc.length&&!res.length)return `<p class="vacio">Aún no hay postulaciones internacionales. Cuando marques <b>Ya postulé</b>, aparecerán aquí.</p>`;
+    return grupo("Marcadas por ti",loc,"Solo se ven en este navegador hasta anotarlas en el registro.")
+      +grupo("Sin respuesta",L.map(p=>tarjetaPostulacion(p)))+plegado("Con resultado",res,"int-resultado","Procesos que ya tuvieron respuesta.");
+  }
+  if(!INT.jobs.length)return `<p class="vacio">Todavía no hay ofertas internacionales registradas.</p>`;
+  const cad=caducadasInt().map(j=>`<li class="tarjeta compacta">${logoHTML(j.company)}<div class="cuerpo"><h4 class="cargo">${esc(j.title)}</h4><p class="empresa">${esc(j.company)}</p>
+    <p class="datos"><span>${esc(lugarDe(j)||"Remoto")}</span><span>${esc(j.etapa==="caducada"?j.motivo:"Venció su plazo")}</span></p></div></li>`);
+  const cer=marcasVivasInt(cerradas).map(([j,f])=>tarjetaLocal(j,f,"data-deshacer-cerro"));
+  const pie=plegado("Marcadas por ti como cerradas",cer,"int-cerradas","Solo se ven en este navegador.")+plegado("Caducadas",cad,"int-caducadas","Cerradas o vencidas. No se borran.");
+  if(!pendientesInt().length)return `<p class="vacio">No quedan ofertas internacionales por postular.</p>`+pie;
+  const todas=filtradasInt();
+  if(!todas.length)return vacioConLimpiar("No hay ofertas con estos filtros.")+pie;
+  const arriba=hayFiltros()?[]:destacadas(pendientesInt(),INT.reporte).map(e=>e.j);
+  return gruposPorCalce(todas.filter(j=>!arriba.includes(j)).sort(ORDENES[filtros.ordenI]),"int-")+pie;
+}
+function chipsPaises(){
+  const P=pendientesInt(), cuenta=k=>P.filter(j=>paisDe(j)===k).length;
+  const lista=[...PAISES,...(P.some(j=>paisDe(j)==="Otros")?["Otros"]:[])];
+  const texto=k=>k==="Remoto"||k==="España"||k==="Otros"?(CHIP_PAIS[k]||k):`${k} · ${CHIP_PAIS[k]}`;
+  const chip=(k,t,n)=>`<button type="button" data-pais="${esc(k)}" aria-pressed="${filtros.pais===k}">${esc(t)}<span class="n">${n}</span></button>`;
+  return `<fieldset class="paises"><legend>País</legend><div class="chips">${chip("","Todos",P.length)}${lista.map(k=>chip(k,texto(k),cuenta(k))).join("")}</div></fieldset>`;
+}
+function permisosHTML(){
+  const filas=(INT.permisos||[]).map(x=>`<dt>${esc(x.pais)}</dt><dd>${esc(x.permiso)}</dd>`).join("");
+  return `<details class="ayuda"><summary>${icono("flecha","ico giro")}¿Qué significa cada cosa?</summary><dl>
+    <dt>Remoto desde Chile</dt><dd>Acepta gente que vive en Chile. Las demás son para mudarse.</dd>
+    <dt>Patrocina visa</dt><dd>El aviso dice que el empleador tramita el permiso de trabajo.</dd>
+    <dt>Pide permiso de trabajo</dt><dd>Exige tenerlo de antes. Con pasaporte chileno, difícil.</dd>
+    <dt>Calce</dt><dd>Igual que en Chile: con número si ya se leyó el aviso completo.</dd></dl></details>
+    ${filas?`<details class="ayuda"><summary>${icono("flecha","ico giro")}Permisos de trabajo por país</summary><dl>${filas}<dd class="nota">Resumen general para pasaporte chileno. Revisa la fuente oficial antes de decidir.</dd></dl></details>`:""}`;
+}
+function vistaInternacional(){
+  const sub=subInt(), n={"":pendientesInt().length,postuladas:sinRespuestaInt().length+marcasVivasInt(marcadas).length,proceso:enProcesoInt().length};
+  const segmento=`<nav class="segmento" aria-label="Listas internacionales">${Object.entries(SUBINT).map(([k,t])=>
+    `<a href="#internacional${k?"/"+k:""}" ${sub===k?'aria-current="page"':""}>${t} <span class="n">${n[k]}</span></a>`).join("")}</nav>`;
+  const filtrosHTML=sub?"":`${chipsPaises()}<form class="herramientas" onsubmit="return false">
+    <label class="campo buscar">Buscar<input type="search" id="qI" value="${esc(filtros.qI)}" placeholder="Cargo, empresa o ciudad"></label>
+    <label class="campo">Modalidad<select id="modo"><option value="">Todas</option><option value="mudarse" ${filtros.modo==="mudarse"?"selected":""}>Para mudarse</option><option value="remoto" ${filtros.modo==="remoto"?"selected":""}>Remoto desde Chile</option></select></label>
+    <label class="campo">Ordenar por<select id="ordenI"><option value="calce" ${filtros.ordenI==="calce"?"selected":""}>Mejor calce</option><option value="recientes" ${filtros.ordenI==="recientes"?"selected":""}>Más recientes</option><option value="plazo" ${filtros.ordenI==="plazo"?"selected":""}>Cierre más próximo</option></select></label>
+  </form>${conteoHTML()}`;
+  return `<h2 tabindex="-1">Internacional</h2>
+  <p class="intro">Bogotá, Ciudad de México, Buenos Aires, São Paulo, España y remotas desde Chile. Se registran aparte de tu búsqueda en Chile.</p>
+  ${permisosHTML()}
+  ${segmento}
+  ${sub?"":`<div id="destacadas">${cuerpoDestacadas(pendientesInt(),INT.reporte)}</div>`}
+  ${filtrosHTML}
+  <div id="resultados">${cuerpoInt()}</div>`;
+}
 function cuerpoRegistro(){
   const L=caducadas().filter(j=>contiene(filtros.qR,j.title,j.company));
   const vis=L.slice(0,filtros.verR).map(j=>`<li class="tarjeta compacta">${logoHTML(j.company)}<div class="cuerpo">
@@ -562,6 +666,7 @@ function vistaRegistro(){
 function pintarConteo(){
   const v=vistaActual(), e=document.getElementById("estado"), b=document.getElementById("limpiar"); if(!e)return;
   if(v==="pendientes"){const t=pendientes().length;e.textContent=hayFiltros()?`${filtradasPend().length} de ${plural(t,"oferta","ofertas")}`:plural(t,"oferta abierta","ofertas abiertas");}
+  else if(v==="internacional"){const t=pendientesInt().length;e.textContent=hayFiltros()?`${filtradasInt().length} de ${plural(t,"oferta","ofertas")}`:plural(t,"oferta abierta","ofertas abiertas");}
   else if(v==="postuladas"){const loc=marcasVivas(marcadas), t=sinRespuesta().length+loc.length, n=filtradasPost().length+loc.filter(([j])=>contiene(filtros.qP,j.title,j.company)).length;e.textContent=hayFiltros()?`${n} de ${plural(t,"postulación","postulaciones")}`:plural(t,"postulación","postulaciones")+" sin respuesta";}
   if(b)b.hidden=!hayFiltros();
 }
@@ -569,15 +674,24 @@ function render(foco){
   const v=vistaActual();
   pintarNav();
   const m=document.getElementById("contenido");
-  m.innerHTML={pendientes:vistaPendientes,postuladas:vistaPostuladas,proceso:vistaProceso,registro:vistaRegistro}[v]();
+  m.innerHTML={pendientes:vistaPendientes,postuladas:vistaPostuladas,proceso:vistaProceso,registro:vistaRegistro,internacional:vistaInternacional}[v]();
   pintarConteo();
-  document.title=`${v==="registro"?"Registro anterior":VISTAS[v][0]} · Visor de trabajos`;
+  document.title=`${v==="registro"?"Registro anterior":v==="internacional"?`Internacional: ${SUBINT[subInt()]}`:VISTAS[v][0]} · Visor de trabajos`;
   if(foco){m.querySelector("h2").focus({preventScroll:true});window.scrollTo(0,0);}
 }
 function refrescarResultados(){
   const v=vistaActual(), r=document.getElementById("resultados"), d=document.getElementById("destacadas");
   if(v==="proceso")return;
-  if(d)d.innerHTML=cuerpoDestacadas();
+  if(v==="internacional"){
+    if(d)d.innerHTML=cuerpoDestacadas(pendientesInt(),INT.reporte);
+    if(r)r.innerHTML=cuerpoInt();
+    const ch=document.querySelector(".paises"), f=document.activeElement?.dataset?.pais;
+    if(ch){ch.outerHTML=chipsPaises();if(f!==undefined)document.querySelector(`[data-pais="${CSS.escape(f)}"]`)?.focus({preventScroll:true});}
+    const n=[pendientesInt().length,sinRespuestaInt().length+marcasVivasInt(marcadas).length,enProcesoInt().length];
+    document.querySelectorAll(".segmento .n").forEach((el,i)=>{el.textContent=n[i];});
+    pintarConteo();return;
+  }
+  if(d)d.innerHTML=cuerpoDestacadas(pendientes(),DATOS.reporte);
   if(r)r.innerHTML={pendientes:cuerpoPendientes,postuladas:cuerpoPostuladas,registro:cuerpoRegistro}[v]();
   const nn=document.getElementById("numNuevas"); if(nn)nn.textContent=pendientes().filter(esNueva).length;
   pintarConteo();
@@ -606,14 +720,15 @@ function enfocar(id){
 document.getElementById("saltar").addEventListener("click",e=>{e.preventDefault();document.getElementById("contenido").focus();});
 document.addEventListener("input",e=>{
   const id=e.target.id;
-  if(id==="q")filtros.q=e.target.value; else if(id==="qP")filtros.qP=e.target.value;
+  if(id==="q")filtros.q=e.target.value; else if(id==="qP")filtros.qP=e.target.value; else if(id==="qI")filtros.qI=e.target.value;
   else if(id==="qR"){filtros.qR=e.target.value;filtros.verR=50;} else return;
   refrescarResultados();
 });
 document.addEventListener("change",e=>{
   const id=e.target.id;
   if(id==="area")filtros.area=e.target.value; else if(id==="orden")filtros.orden=e.target.value;
-  else if(id==="nuevas")filtros.nuevas=e.target.checked; else if(id==="canal")filtros.canal=e.target.value; else return;
+  else if(id==="nuevas")filtros.nuevas=e.target.checked; else if(id==="canal")filtros.canal=e.target.value;
+  else if(id==="modo")filtros.modo=e.target.value; else if(id==="ordenI")filtros.ordenI=e.target.value; else return;
   refrescarResultados();
 });
 const hoyISO=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`};
@@ -624,7 +739,8 @@ document.addEventListener("click",e=>{
   const b=e.target.closest("button"); if(!b)return;
   const d=b.dataset;
   if(b.id==="verMas"){filtros.verR+=50;refrescarResultados();return;}
-  if(d.limpiar){Object.assign(filtros,{q:"",area:"",nuevas:false,qP:"",canal:""});render();document.getElementById("estado")?.focus({preventScroll:true});return;}
+  if(d.pais!==undefined){filtros.pais=filtros.pais===d.pais?"":d.pais;refrescarResultados();return;}
+  if(d.limpiar){Object.assign(filtros,{q:"",area:"",nuevas:false,qP:"",canal:"",qI:"",pais:"",modo:""});render();document.getElementById("estado")?.focus({preventScroll:true});return;}
   if(d.postule){const v=vecinoDe(b);marcadas[d.postule]=hoyISO();store.set("visor_marcadas",marcadas);actualizar();enfocar(v);
     avisar("Pasó a Postuladas.",`<button type="button" data-deshacer-post="${esc(d.postule)}">Deshacer</button>`);}
   else if(d.cerro){const v=vecinoDe(b);cerradas[d.cerro]=hoyISO();store.set("visor_cerradas",cerradas);actualizar();enfocar(v);
@@ -638,7 +754,10 @@ window.addEventListener("hashchange",()=>render(true));
 document.getElementById("marca").insertAdjacentHTML("afterbegin",icono("castillo"));
 fetch("../data/jobs.json?v="+Date.now()).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
   DATOS=d; jobs=d.jobs; postulaciones=d.postulaciones||[];
+  if(d.internacional)INT=Object.assign(INT,d.internacional);
+  INT.jobs.forEach(j=>{if(!("country" in j))j.country="";});
   ultimaFecha=jobs.reduce((m,j)=>(j.first_seen||"")>m?j.first_seen:m,"");
+  ultimaFechaInt=INT.jobs.reduce((m,j)=>(j.first_seen||"")>m?j.first_seen:m,"");
   const u=new Date(d.updated);
   document.getElementById("actualizado").textContent=`Última revisión: ${u.getDate()} ${MESES[u.getMonth()]}, ${String(u.getHours()).padStart(2,"0")}:${String(u.getMinutes()).padStart(2,"0")}`;
   render();
