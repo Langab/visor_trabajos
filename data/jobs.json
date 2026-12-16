@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:42:33.287198+00:00",
+ "updated": "2026-12-16T15:57:39.586912+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -473,7 +473,7 @@
    "first_seen": "2026-12-16",
    "date_posted": "2026-12-16",
    "fit": "medium",
-   "status": "nueva",
+   "status": "evaluada",
    "salary": "",
    "category": "datos-bi",
    "source": "LinkedIn",
@@ -481,7 +481,7 @@
    "deadline": "",
    "applied_date": "",
    "match_pct": 55,
-   "cv_listo": false,
+   "cv_listo": true,
    "etapa": "pendiente",
    "motivo": ""
   },
@@ -3575,7 +3575,7 @@
    "first_seen": "2026-12-16",
    "date_posted": "2026-12-15",
    "fit": "medium",
-   "status": "nueva",
+   "status": "postulada",
    "salary": "",
    "category": "educacion",
    "source": "Empleos con Propósito",
@@ -3584,7 +3584,7 @@
    "applied_date": "",
    "match_pct": 62,
    "cv_listo": false,
-   "etapa": "pendiente",
+   "etapa": "postulada",
    "motivo": ""
   },
   {
@@ -3993,7 +3993,7 @@
    "first_seen": "2026-12-15",
    "date_posted": "2026-12-14",
    "fit": "medium",
-   "status": "nueva",
+   "status": "cv_listo",
    "salary": "",
    "category": "investigacion",
    "source": "Empleos con Propósito / ONU",
@@ -4001,7 +4001,7 @@
    "deadline": "2026-12-20",
    "applied_date": "",
    "match_pct": 60,
-   "cv_listo": false,
+   "cv_listo": true,
    "etapa": "pendiente",
    "motivo": ""
   },
@@ -50500,6 +50500,15 @@
  "postulaciones": [
   {
    "etapa": "sin_respuesta",
+   "empresa": "Instituto Profesional IACC",
+   "cargo": "Especialista de Evaluación Interna y Externa",
+   "fecha": "2026-12-16",
+   "canal": "Laborum (postulación rápida)",
+   "detalle": "Postulación enviada con el perfil de Laborum.",
+   "url": "https://www.laborum.cl/empleos/especialista-de-evaluacion-interna-y-externa-instituto-profesional-iacc-1118700533.html"
+  },
+  {
+   "etapa": "sin_respuesta",
    "empresa": "Grupo RH Chile",
    "cargo": "Analista BI & Data Analytics",
    "fecha": "2026-12-15",
@@ -50522,7 +50531,7 @@
    "cargo": "Analista de Datos e Indicadores, Proyecto InES Género",
    "fecha": "2026-12-15",
    "canal": "trabajando.cl (portal UAH)",
-   "detalle": "Postulada el 15-12 con CV adaptado y carta.",
+   "detalle": "Postulada el 15-12 con CV adaptado y carta. El 16-12 respondió las 8 preguntas del proceso en Evaluar.",
    "url": "https://uahurtado.trabajando.cl/trabajo/6161280-analista-de-datos-e-indicadores-proyecto-ines"
   },
   {
@@ -50531,7 +50540,7 @@
    "cargo": "Coordinador/a del Proyecto Trayectorias",
    "fecha": "2026-12-15",
    "canal": "trabajando.cl (portal UAH)",
-   "detalle": "Postulada el 15-12 con CV adaptado y carta.",
+   "detalle": "Postulada el 15-12 con CV adaptado y carta. El 16-12 respondió las 9 preguntas del proceso en Evaluar.",
    "url": "https://uahurtado.trabajando.cl/trabajo/6161205-coordinador-a-del-proyecto-trayectorias"
   },
   {
