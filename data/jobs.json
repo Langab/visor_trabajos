@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:13:19.153449+00:00",
+ "updated": "2026-12-17T17:07:17.602464+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -2322,7 +2322,7 @@
    "first_seen": "2026-12-17",
    "date_posted": "2026-12-16",
    "fit": "high",
-   "status": "nueva",
+   "status": "cerrada",
    "salary": "",
    "category": "investigacion",
    "source": "LinkedIn",
@@ -2331,8 +2331,8 @@
    "applied_date": "",
    "match_pct": 85,
    "cv_listo": false,
-   "etapa": "pendiente",
-   "motivo": ""
+   "etapa": "caducada",
+   "motivo": "Marcada como cerrada"
   },
   {
    "id": "https://www.linkedin.com/jobs/view/4503250875",
