@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:07:17.602464+00:00",
+ "updated": "2026-12-17T17:18:22.292227+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -341,7 +341,7 @@
    "city": "Santiago",
    "first_seen": "2026-12-17",
    "date_posted": "2026-12-17",
-   "fit": "medium",
+   "fit": "low",
    "status": "nueva",
    "salary": "",
    "category": "educacion",
@@ -349,7 +349,7 @@
    "modality": "no_especificado",
    "deadline": "",
    "applied_date": "",
-   "match_pct": 60,
+   "match_pct": 20,
    "cv_listo": false,
    "etapa": "pendiente",
    "motivo": ""
@@ -22499,17 +22499,17 @@
    "city": "Santiago",
    "first_seen": "2026-11-30",
    "date_posted": "2026-11-30",
-   "fit": "low",
-   "status": "descartada",
+   "fit": "medium",
+   "status": "cv_listo",
    "salary": "",
    "category": "datos-bi",
    "source": "LinkedIn",
    "modality": "",
    "deadline": "",
    "applied_date": "",
-   "match_pct": 20,
-   "cv_listo": false,
-   "etapa": "descartada",
+   "match_pct": 45,
+   "cv_listo": true,
+   "etapa": "pendiente",
    "motivo": ""
   },
   {
