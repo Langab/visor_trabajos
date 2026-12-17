@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:18:22.292227+00:00",
+ "updated": "2026-12-17T17:31:02.313042+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -22500,7 +22500,7 @@
    "first_seen": "2026-11-30",
    "date_posted": "2026-11-30",
    "fit": "medium",
-   "status": "cv_listo",
+   "status": "postulada",
    "salary": "",
    "category": "datos-bi",
    "source": "LinkedIn",
@@ -22508,8 +22508,8 @@
    "deadline": "",
    "applied_date": "",
    "match_pct": 45,
-   "cv_listo": true,
-   "etapa": "pendiente",
+   "cv_listo": false,
+   "etapa": "postulada",
    "motivo": ""
   },
   {
@@ -51709,6 +51709,15 @@
   }
  ],
  "postulaciones": [
+  {
+   "etapa": "sin_respuesta",
+   "empresa": "Buk",
+   "cargo": "Data Scientist",
+   "fecha": "2026-12-17",
+   "canal": "Luk (portal de Buk)",
+   "detalle": "Postulada por Luk tras el post del líder del equipo de Data Science, que busca perfiles de investigación y sector público.",
+   "url": "https://www.linkedin.com/jobs/view/4495965745"
+  },
   {
    "etapa": "sin_respuesta",
    "empresa": "Instituto Profesional IACC",
