@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:15:36.290230+00:00",
+ "updated": "2026-12-18T18:08:45.310257+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -20320,16 +20320,16 @@
    "city": "Santiago",
    "first_seen": "2026-12-18",
    "date_posted": "2026-12-04",
-   "fit": "high",
-   "status": "nueva",
+   "fit": "medium",
+   "status": "cv_listo",
    "salary": "",
    "category": "datos-bi",
    "source": "LinkedIn (muro)",
    "modality": "no_especificado",
    "deadline": "",
    "applied_date": "",
-   "match_pct": 80,
-   "cv_listo": false,
+   "match_pct": 60,
+   "cv_listo": true,
    "etapa": "pendiente",
    "motivo": ""
   },
@@ -57037,7 +57037,7 @@
   {
    "date": "2026-12-18",
    "new": 71,
-   "new_high": 1,
+   "new_high": 0,
    "new_ids": [
     "https://www.bcentral.cl/web/banco-central/oportunidades-de-trabajo-detalle/-/detalle/oportunidad-de-trabajo-8516",
     "https://www.bcentral.cl/web/banco-central/oportunidades-de-trabajo-detalle/-/detalle/oportunidad-de-trabajo-8515",
