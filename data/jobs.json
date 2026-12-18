@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:59:10.832220+00:00",
+ "updated": "2026-12-18T21:05:30.921625+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -1794,7 +1794,7 @@
    "first_seen": "2026-12-18",
    "date_posted": "2026-12-17",
    "fit": "medium",
-   "status": "nueva",
+   "status": "postulada",
    "salary": "",
    "category": "datos-bi",
    "source": "Empleos con Propósito",
@@ -1803,7 +1803,7 @@
    "applied_date": "",
    "match_pct": 55,
    "cv_listo": false,
-   "etapa": "pendiente",
+   "etapa": "postulada",
    "motivo": ""
   },
   {
@@ -21377,7 +21377,7 @@
    "first_seen": "2026-12-18",
    "date_posted": "2026-12-04",
    "fit": "medium",
-   "status": "cv_listo",
+   "status": "postulada",
    "salary": "",
    "category": "datos-bi",
    "source": "LinkedIn (muro)",
@@ -21385,8 +21385,8 @@
    "deadline": "",
    "applied_date": "",
    "match_pct": 60,
-   "cv_listo": true,
-   "etapa": "pendiente",
+   "cv_listo": false,
+   "etapa": "postulada",
    "motivo": ""
   },
   {
@@ -54329,6 +54329,24 @@
  "postulaciones": [
   {
    "etapa": "sin_respuesta",
+   "empresa": "CMMEdu, Centro de Modelamiento Matemático, Universidad de Chile",
+   "cargo": "Coordinador/a del Área de Seguimiento y Evaluación",
+   "fecha": "2026-12-18",
+   "canal": "Correo directo",
+   "detalle": "CV y carta enviados por correo a la coordinación general del laboratorio.",
+   "url": "mailto:sofia.bustos@uchile.cl#cmmedu-seguimiento-evaluacion"
+  },
+  {
+   "etapa": "sin_respuesta",
+   "empresa": "INACAP",
+   "cargo": "Analista de Datos, Sede Central",
+   "fecha": "2026-12-18",
+   "canal": "Portal INACAP (trabajando.com)",
+   "detalle": "Postulación enviada con el perfil de trabajando.com.",
+   "url": "https://inacap.trabajando.cl/trabajo/6162623-analista-de-datos-sede-central"
+  },
+  {
+   "etapa": "sin_respuesta",
    "empresa": "Buk",
    "cargo": "Data Scientist",
    "fecha": "2026-12-17",
@@ -58220,20 +58238,8 @@
  ],
  "reporte": {
   "fecha": "2026-12-18",
-  "resumen": "Segunda revisión del día: 505 publicaciones del muro, LinkedIn, Empleos Públicos y Empleos con Propósito. No apareció nada mejor que lo de la mañana. Siguen primero el CMMEdu (U. de Chile), con CV y carta listos, e INACAP, que cierra el 24-12. Lo nuevo más cercano es un cargo junior de experiencia de clientes en Itaú.",
+  "resumen": "Segunda revisión del día: 505 publicaciones del muro, LinkedIn, Empleos Públicos y Empleos con Propósito. Ya están postuladas las dos mejores del día, CMMEdu (U. de Chile) e INACAP. De lo nuevo, lo más cercano es un cargo junior de experiencia de clientes en Itaú.",
   "prioridades": [
-   {
-    "id": "mailto:sofia.bustos@uchile.cl#cmmedu-seguimiento-evaluacion",
-    "url": "mailto:sofia.bustos@uchile.cl",
-    "titulo": "Coordinador/a de Seguimiento y Evaluación · CMMEdu, U. de Chile",
-    "porque": "Evaluar programas educativos y orientar su mejora, como el seguimiento de indicadores del SLEP. Pide métodos cuantitativos avanzados."
-   },
-   {
-    "id": "https://inacap.trabajando.cl/trabajo/6162623-analista-de-datos-sede-central",
-    "url": "https://inacap.trabajando.cl/trabajo/6162623-analista-de-datos-sede-central",
-    "titulo": "Analista de Datos · INACAP Sede Central",
-    "porque": "Tableros, gobernanza de datos y adopción de IA en una institución educativa. Cierra el 24-12."
-   },
    {
     "id": "https://www.linkedin.com/jobs/view/4504134368",
     "url": "https://www.linkedin.com/jobs/view/4504134368",
