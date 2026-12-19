@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:50:37.409786+00:00",
+ "updated": "2026-12-19T17:10:11.113462+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -62819,7 +62819,7 @@
     "first_seen": "2026-12-19",
     "date_posted": "2026-12-16",
     "fit": "high",
-    "status": "nueva",
+    "status": "cv_listo",
     "salary": "",
     "category": "investigacion",
     "source": "LinkedIn",
@@ -62827,7 +62827,7 @@
     "deadline": "",
     "applied_date": "",
     "match_pct": 80,
-    "cv_listo": false,
+    "cv_listo": true,
     "country": "México",
     "remote_from_chile": null,
     "idiomas": "",
