@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:20:57.475014+00:00",
+ "updated": "2026-12-19T16:28:08.696801+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -275,7 +275,7 @@
    "first_seen": "2026-12-19",
    "date_posted": "",
    "fit": "high",
-   "status": "nueva",
+   "status": "postulada",
    "salary": "",
    "category": "datos-bi",
    "source": "Empleos con Propósito / UAI",
@@ -284,7 +284,7 @@
    "applied_date": "",
    "match_pct": 75,
    "cv_listo": false,
-   "etapa": "pendiente",
+   "etapa": "postulada",
    "motivo": ""
   },
   {
@@ -55759,6 +55759,15 @@
  "postulaciones": [
   {
    "etapa": "sin_respuesta",
+   "empresa": "Universidad Adolfo Ibáñez, GobLab",
+   "cargo": "Analista Proyectos GobLab",
+   "fecha": "2026-12-19",
+   "canal": "Portal Buk de la UAI",
+   "detalle": "Formulario, CV, carta y certificado de título enviados por el portal.",
+   "url": "https://uai.buk.cl/seleccions/b01cf27d51acf62dd547f1ef66822431a3c454a9ba215daf679444e8f0707a14a701203612f4ed123653b2d203b6cda92d0a189c305bfc858001e96e756f2011/postular?referrer=external"
+  },
+  {
+   "etapa": "sin_respuesta",
    "empresa": "CMMEdu, Centro de Modelamiento Matemático, Universidad de Chile",
    "cargo": "Coordinador/a del Área de Seguimiento y Evaluación",
    "fecha": "2026-12-18",
@@ -59741,14 +59750,8 @@
  ],
  "reporte": {
   "fecha": "2026-12-19",
-  "resumen": "Empleos Públicos leído completo con un método nuevo (264 concursos abiertos, 104 en la RM) y 507 publicaciones del muro de LinkedIn. El muro no trajo nada mejor: sigue primero el GobLab de la UAI, con CV y carta listos, y después QuePlan y WiTI.",
+  "resumen": "Empleos Públicos leído completo con un método nuevo (264 concursos abiertos, 104 en la RM) y 507 publicaciones del muro de LinkedIn. La postulación al GobLab de la UAI ya está enviada; siguen por revisar QuePlan y WiTI.",
   "prioridades": [
-   {
-    "id": "https://uai.buk.cl/seleccions/b01cf27d51acf62dd547f1ef66822431a3c454a9ba215daf679444e8f0707a14a701203612f4ed123653b2d203b6cda92d0a189c305bfc858001e96e756f2011/postular?referrer=external",
-    "url": "https://uai.buk.cl/seleccions/b01cf27d51acf62dd547f1ef66822431a3c454a9ba215daf679444e8f0707a14a701203612f4ed123653b2d203b6cda92d0a189c305bfc858001e96e756f2011/postular?referrer=external",
-    "titulo": "Analista Proyectos GobLab · Universidad Adolfo Ibáñez",
-    "porque": "Proyectos de datos e IA para el sector público. Acepta Ciencias Sociales y pide 2 años de experiencia e inglés intermedio-alto."
-   },
    {
     "id": "https://www.linkedin.com/jobs/view/4500723691",
     "url": "https://www.linkedin.com/jobs/view/4500723691",
