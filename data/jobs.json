@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:29:45.862966+00:00",
+ "updated": "2026-12-19T16:35:30.923498+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -37593,7 +37593,7 @@
    "first_seen": "2026-12-19",
    "date_posted": "2026-11-09",
    "fit": "high",
-   "status": "nueva",
+   "status": "evaluada",
    "salary": "",
    "category": "datos-bi",
    "source": "Laborum (alerta por correo)",
@@ -37601,7 +37601,7 @@
    "deadline": "",
    "applied_date": "",
    "match_pct": 78,
-   "cv_listo": false,
+   "cv_listo": true,
    "etapa": "pendiente",
    "motivo": ""
   },
@@ -60028,6 +60028,12 @@
   "fecha": "2026-12-19",
   "resumen": "Empleos Públicos leído completo con un método nuevo (264 concursos abiertos, 104 en la RM) y 507 publicaciones del muro de LinkedIn. La postulación al GobLab de la UAI ya está enviada; siguen por revisar QuePlan y WiTI.",
   "prioridades": [
+   {
+    "id": "https://www.laborum.cl/empleos/analista-senior-de-datos-area-de-experiencia-estudiantil-iplacex-s.a.-1118514250.html",
+    "url": "https://www.laborum.cl/empleos/analista-senior-de-datos-area-de-experiencia-estudiantil-iplacex-s.a.-1118514250.html",
+    "titulo": "Analista Senior de Datos, Experiencia Estudiantil · IPLACEX",
+    "porque": "Retención estudiantil con tableros y reportes. CV y carta listos; pide SQL avanzado y el aviso es del 9 de noviembre."
+   },
    {
     "id": "https://www.linkedin.com/jobs/view/4500723691",
     "url": "https://www.linkedin.com/jobs/view/4500723691",
