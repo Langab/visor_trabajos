@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:10:11.113462+00:00",
+ "updated": "2026-12-20T04:40:22.861386+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -40110,8 +40110,8 @@
    "applied_date": "",
    "match_pct": 45,
    "cv_listo": false,
-   "etapa": "pendiente",
-   "motivo": ""
+   "etapa": "caducada",
+   "motivo": "Más de 45 días publicada, sin plazo"
   },
   {
    "id": "https://www.linkedin.com/jobs/view/4477407213",
@@ -40154,8 +40154,8 @@
    "applied_date": "",
    "match_pct": 75,
    "cv_listo": true,
-   "etapa": "pendiente",
-   "motivo": ""
+   "etapa": "caducada",
+   "motivo": "Más de 45 días publicada, sin plazo"
   },
   {
    "id": "https://www.linkedin.com/jobs/view/4486539002",
@@ -40176,8 +40176,8 @@
    "applied_date": "",
    "match_pct": 60,
    "cv_listo": false,
-   "etapa": "pendiente",
-   "motivo": ""
+   "etapa": "caducada",
+   "motivo": "Más de 45 días publicada, sin plazo"
   },
   {
    "id": "https://www.linkedin.com/jobs/view/4486526770",
@@ -40220,8 +40220,8 @@
    "applied_date": "",
    "match_pct": 60,
    "cv_listo": false,
-   "etapa": "pendiente",
-   "motivo": ""
+   "etapa": "caducada",
+   "motivo": "Más de 45 días publicada, sin plazo"
   },
   {
    "id": "https://www.linkedin.com/jobs/view/4478151406",
@@ -40264,8 +40264,8 @@
    "applied_date": "",
    "match_pct": 55,
    "cv_listo": false,
-   "etapa": "pendiente",
-   "motivo": ""
+   "etapa": "caducada",
+   "motivo": "Más de 45 días publicada, sin plazo"
   },
   {
    "id": "https://www.linkedin.com/jobs/view/4485087781",
@@ -40616,8 +40616,8 @@
    "applied_date": "",
    "match_pct": 50,
    "cv_listo": false,
-   "etapa": "pendiente",
-   "motivo": ""
+   "etapa": "caducada",
+   "motivo": "Más de 45 días publicada, sin plazo"
   },
   {
    "id": "https://www.linkedin.com/jobs/view/4482771613",
@@ -62819,20 +62819,20 @@
     "first_seen": "2026-12-19",
     "date_posted": "2026-12-16",
     "fit": "high",
-    "status": "cv_listo",
+    "status": "postulada",
     "salary": "",
     "category": "investigacion",
     "source": "LinkedIn",
     "modality": "remoto",
     "deadline": "",
-    "applied_date": "",
+    "applied_date": "2026-12-20",
     "match_pct": 80,
-    "cv_listo": true,
+    "cv_listo": false,
     "country": "México",
     "remote_from_chile": null,
     "idiomas": "",
-    "visa": "No menciona",
-    "etapa": "pendiente",
+    "visa": "El formulario pregunta por el permiso para trabajar en México",
+    "etapa": "postulada",
     "motivo": ""
    },
    {
@@ -66736,7 +66736,18 @@
     "motivo": "Más de 45 días publicada, sin plazo"
    }
   ],
-  "postulaciones": [],
+  "postulaciones": [
+   {
+    "etapa": "sin_respuesta",
+    "empresa": "YouGov",
+    "cargo": "Survey Analytics Analyst II",
+    "fecha": "2026-12-20",
+    "canal": "Portal de YouGov (Workday)",
+    "detalle": "Formulario, CV y carta en inglés enviados por el portal. YouGov confirmó la recepción por correo.",
+    "url": "https://www.linkedin.com/jobs/view/4501611625/",
+    "pais": "México"
+   }
+  ],
   "reporte": {
    "fecha": "2026-12-19",
    "prioridades": [
