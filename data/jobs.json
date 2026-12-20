@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:40:22.861386+00:00",
+ "updated": "2026-12-20T04:50:48.457838+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -10330,7 +10330,7 @@
    "first_seen": "2026-12-15",
    "date_posted": "2026-12-14",
    "fit": "medium",
-   "status": "cv_listo",
+   "status": "descartada",
    "salary": "",
    "category": "investigacion",
    "source": "Empleos con Propósito / ONU",
@@ -10338,8 +10338,8 @@
    "deadline": "2026-12-20",
    "applied_date": "",
    "match_pct": 60,
-   "cv_listo": true,
-   "etapa": "pendiente",
+   "cv_listo": false,
+   "etapa": "descartada",
    "motivo": ""
   },
   {
