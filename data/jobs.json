@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:35:02.281548+00:00",
+ "updated": "2026-12-20T17:01:05.978990+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -2343,7 +2343,7 @@
    "first_seen": "2026-12-20",
    "date_posted": "2026-12-19",
    "fit": "medium",
-   "status": "nueva",
+   "status": "evaluada",
    "salary": "Bruta desde $1.760.000",
    "category": "investigacion",
    "source": "LinkedIn",
@@ -2351,7 +2351,7 @@
    "deadline": "",
    "applied_date": "",
    "match_pct": 65,
-   "cv_listo": false,
+   "cv_listo": true,
    "etapa": "pendiente",
    "motivo": ""
   },
@@ -63246,7 +63246,7 @@
     "id": "https://www.linkedin.com/jobs/view/4504370734",
     "url": "https://www.linkedin.com/jobs/view/4504370734",
     "titulo": "Analista de Gestión de Proyectos de Investigación · Global Coach",
-    "porque": "Nueva, 3 cupos. Evalúa concursos de investigación y acepta Ciencias Sociales. Presencial, plazo fijo de 12 meses."
+    "porque": "3 cupos, CV y carta listos. Evalúa concursos de investigación y acepta Ciencias Sociales. Presencial, plazo fijo de 12 meses."
    },
    {
     "id": "https://www.linkedin.com/jobs/view/4500723691",
