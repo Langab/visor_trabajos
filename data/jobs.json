@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:01:05.978990+00:00",
+ "updated": "2026-12-20T17:08:38.614925+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -2343,16 +2343,16 @@
    "first_seen": "2026-12-20",
    "date_posted": "2026-12-19",
    "fit": "medium",
-   "status": "evaluada",
+   "status": "postulada",
    "salary": "Bruta desde $1.760.000",
    "category": "investigacion",
    "source": "LinkedIn",
    "modality": "presencial",
-   "deadline": "",
+   "deadline": "2027-03-03",
    "applied_date": "",
    "match_pct": 65,
-   "cv_listo": true,
-   "etapa": "pendiente",
+   "cv_listo": false,
+   "etapa": "postulada",
    "motivo": ""
   },
   {
@@ -59090,6 +59090,15 @@
   },
   {
    "etapa": "sin_respuesta",
+   "empresa": "Global Coach Consultores",
+   "cargo": "Analista de Gestión de Proyectos de Investigación",
+   "fecha": "2026-12-20",
+   "canal": "Chiletrabajos",
+   "detalle": "Postulación enviada con CV adaptado, carta y respuestas al formulario.",
+   "url": "https://www.linkedin.com/jobs/view/4504370734"
+  },
+  {
+   "etapa": "sin_respuesta",
    "empresa": "Universidad Adolfo Ibáñez, GobLab",
    "cargo": "Analista Proyectos GobLab",
    "fecha": "2026-12-19",
@@ -63240,14 +63249,8 @@
  ],
  "reporte": {
   "fecha": "2026-12-20",
-  "resumen": "Portales y 507 publicaciones del muro de LinkedIn. Aparece una oferta nueva que calza: tres cupos de analista para evaluar concursos de investigación, vía Global Coach. El muro no trajo nada que calce. La postulación a IPLACEX ya está enviada.",
+  "resumen": "Portales y 507 publicaciones del muro de LinkedIn. Aparece una oferta nueva que calza: tres cupos de analista para evaluar concursos de investigación, vía Global Coach. El muro no trajo nada que calce. Las postulaciones a IPLACEX y Global Coach ya están enviadas.",
   "prioridades": [
-   {
-    "id": "https://www.linkedin.com/jobs/view/4504370734",
-    "url": "https://www.linkedin.com/jobs/view/4504370734",
-    "titulo": "Analista de Gestión de Proyectos de Investigación · Global Coach",
-    "porque": "3 cupos, CV y carta listos. Evalúa concursos de investigación y acepta Ciencias Sociales. Presencial, plazo fijo de 12 meses."
-   },
    {
     "id": "https://www.linkedin.com/jobs/view/4500723691",
     "url": "https://www.linkedin.com/jobs/view/4500723691",
