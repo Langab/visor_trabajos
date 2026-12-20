@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:10:07.877608+00:00",
+ "updated": "2026-12-20T16:35:02.281548+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -40651,7 +40651,7 @@
    "first_seen": "2026-12-19",
    "date_posted": "2026-11-09",
    "fit": "high",
-   "status": "evaluada",
+   "status": "postulada",
    "salary": "",
    "category": "datos-bi",
    "source": "Laborum (alerta por correo)",
@@ -40659,8 +40659,8 @@
    "deadline": "",
    "applied_date": "",
    "match_pct": 78,
-   "cv_listo": true,
-   "etapa": "pendiente",
+   "cv_listo": false,
+   "etapa": "postulada",
    "motivo": ""
   },
   {
@@ -59081,6 +59081,15 @@
  "postulaciones": [
   {
    "etapa": "sin_respuesta",
+   "empresa": "IPLACEX",
+   "cargo": "Analista Senior de Datos, Área de Experiencia Estudiantil",
+   "fecha": "2026-12-20",
+   "canal": "Laborum",
+   "detalle": "Postulación enviada con CV y carta adjuntos al perfil y cuatro respuestas al formulario.",
+   "url": "https://www.laborum.cl/empleos/analista-senior-de-datos-area-de-experiencia-estudiantil-iplacex-s.a.-1118514250.html"
+  },
+  {
+   "etapa": "sin_respuesta",
    "empresa": "Universidad Adolfo Ibáñez, GobLab",
    "cargo": "Analista Proyectos GobLab",
    "fecha": "2026-12-19",
@@ -63231,14 +63240,8 @@
  ],
  "reporte": {
   "fecha": "2026-12-20",
-  "resumen": "Portales y 507 publicaciones del muro de LinkedIn. Aparece una oferta nueva que calza: tres cupos de analista para evaluar concursos de investigación, vía Global Coach. El muro no trajo nada que calce. La postulación a IPLACEX está casi lista.",
+  "resumen": "Portales y 507 publicaciones del muro de LinkedIn. Aparece una oferta nueva que calza: tres cupos de analista para evaluar concursos de investigación, vía Global Coach. El muro no trajo nada que calce. La postulación a IPLACEX ya está enviada.",
   "prioridades": [
-   {
-    "id": "https://www.laborum.cl/empleos/analista-senior-de-datos-area-de-experiencia-estudiantil-iplacex-s.a.-1118514250.html",
-    "url": "https://www.laborum.cl/empleos/analista-senior-de-datos-area-de-experiencia-estudiantil-iplacex-s.a.-1118514250.html",
-    "titulo": "Analista Senior de Datos, Experiencia Estudiantil · IPLACEX",
-    "porque": "Retención estudiantil con tableros y reportes. CV y carta listos; pide SQL avanzado y el aviso es del 9 de noviembre."
-   },
    {
     "id": "https://www.linkedin.com/jobs/view/4504370734",
     "url": "https://www.linkedin.com/jobs/view/4504370734",
