@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:38:33.134782+00:00",
+ "updated": "2026-12-21T14:12:57.966517+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -2387,7 +2387,7 @@
    "first_seen": "2026-12-21",
    "date_posted": "2026-12-20",
    "fit": "high",
-   "status": "nueva",
+   "status": "evaluada",
    "salary": "",
    "category": "datos",
    "source": "LinkedIn",
@@ -2395,7 +2395,7 @@
    "deadline": "",
    "applied_date": "",
    "match_pct": 75,
-   "cv_listo": false,
+   "cv_listo": true,
    "etapa": "pendiente",
    "motivo": ""
   },
@@ -65034,7 +65034,7 @@
     "id": "https://www.linkedin.com/jobs/view/4504552048",
     "url": "https://www.linkedin.com/jobs/view/4504552048",
     "titulo": "Analista Experiencia Clientes, Cenco Malls · Cencosud",
-    "porque": "Nueva, 2 cupos. Encuestas de satisfacción, estudios y reportes; acepta Sociología. Pide hasta 2 años de experiencia. Costanera Center, plazo indefinido."
+    "porque": "CV y carta listos. 2 cupos: encuestas de satisfacción, estudios y reportes; acepta Sociología. Pide hasta 2 años de experiencia. Costanera Center, plazo indefinido."
    },
    {
     "id": "https://www.linkedin.com/jobs/view/4502877398",
