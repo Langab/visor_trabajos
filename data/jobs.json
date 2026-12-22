@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:30:42.033405+00:00",
+ "updated": "2026-12-22T19:31:17.631067+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -68716,7 +68716,7 @@
     "first_seen": "2026-12-19",
     "date_posted": "2026-12-16",
     "fit": "high",
-    "status": "postulada",
+    "status": "en_proceso",
     "salary": "",
     "category": "investigacion",
     "source": "LinkedIn",
@@ -72635,12 +72635,12 @@
   ],
   "postulaciones": [
    {
-    "etapa": "sin_respuesta",
+    "etapa": "proceso",
     "empresa": "YouGov",
     "cargo": "Survey Analytics Analyst II",
     "fecha": "2026-12-20",
     "canal": "Portal de YouGov (Workday)",
-    "detalle": "Formulario, CV y carta en inglés enviados por el portal. YouGov confirmó la recepción por correo.",
+    "detalle": "Postulada el 20-12 por Workday. El 22-12 RR.HH. pidió horarios para una llamada de 20 minutos.",
     "url": "https://www.linkedin.com/jobs/view/4501611625/",
     "pais": "México"
    }
