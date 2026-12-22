@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:00:32.830720+00:00",
+ "updated": "2026-12-22T13:13:20.831370+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -1881,7 +1881,7 @@
    "first_seen": "2026-12-22",
    "date_posted": "2026-12-21",
    "fit": "high",
-   "status": "nueva",
+   "status": "postulada",
    "salary": "",
    "category": "investigacion",
    "source": "Empleos con Propósito",
@@ -1890,7 +1890,7 @@
    "applied_date": "",
    "match_pct": 80,
    "cv_listo": false,
-   "etapa": "pendiente",
+   "etapa": "postulada",
    "motivo": ""
   },
   {
@@ -1903,7 +1903,7 @@
    "first_seen": "2026-12-22",
    "date_posted": "2026-12-21",
    "fit": "medium",
-   "status": "nueva",
+   "status": "postulada",
    "salary": "",
    "category": "datos",
    "source": "LinkedIn",
@@ -1912,7 +1912,7 @@
    "applied_date": "",
    "match_pct": 55,
    "cv_listo": false,
-   "etapa": "pendiente",
+   "etapa": "postulada",
    "motivo": ""
   },
   {
@@ -1934,9 +1934,8 @@
    "applied_date": "",
    "match_pct": 55,
    "cv_listo": false,
-   "etapa": "pendiente",
-   "motivo": "",
-   "ya_postulada": "2026-11-09"
+   "etapa": "postulada",
+   "motivo": ""
   },
   {
    "id": "https://externouchile.trabajando.cl/trabajo/6163749-coordinador-a-de-innovacion",
@@ -35952,8 +35951,8 @@
    "applied_date": "",
    "match_pct": 60,
    "cv_listo": false,
-   "etapa": "caducada",
-   "motivo": "Aviso repetido; hay uno más reciente",
+   "etapa": "pendiente",
+   "motivo": "",
    "ya_postulada": "2026-11-09"
   },
   {
@@ -62688,6 +62687,33 @@
   }
  ],
  "postulaciones": [
+  {
+   "etapa": "sin_respuesta",
+   "empresa": "INACAP",
+   "cargo": "Analista Senior de Estudios y Analítica Avanzada, Sede Central",
+   "fecha": "2026-12-22",
+   "canal": "trabajando.cl (portal INACAP)",
+   "detalle": "Postulada el 22-12 con el perfil del portal. CV y carta adaptados listos por si llega el formulario de Buk.",
+   "url": "https://inacap.trabajando.cl/trabajo/6163519-analista-senior-de-estudios-y-analitica-avanzada-sede-central"
+  },
+  {
+   "etapa": "sin_respuesta",
+   "empresa": "Itaú Chile",
+   "cargo": "CX & Insights Analyst",
+   "fecha": "2026-12-22",
+   "canal": "LinkedIn",
+   "detalle": "Solicitud sencilla con CV y carta adaptados.",
+   "url": "https://www.linkedin.com/jobs/view/4504812098"
+  },
+  {
+   "etapa": "sin_respuesta",
+   "empresa": "Tanner Banco Digital",
+   "cargo": "Analista de Inteligencia de Negocios (aviso de diciembre)",
+   "fecha": "2026-12-22",
+   "canal": "LinkedIn",
+   "detalle": "Solicitud sencilla con CV y carta adaptados. Es otro aviso que el de noviembre.",
+   "url": "https://www.linkedin.com/jobs/view/4504875842"
+  },
   {
    "etapa": "sin_respuesta",
    "empresa": "IPLACEX",
