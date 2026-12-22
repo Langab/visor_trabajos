@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:18:14.903255+00:00",
+ "updated": "2026-12-22T19:30:42.033405+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -967,6 +967,28 @@
    "match_pct": null,
    "cv_listo": false,
    "etapa": "descartada",
+   "motivo": ""
+  },
+  {
+   "id": "buk:inacap:analista-senior-arquitectura-gestion-datos",
+   "title": "Analista Senior en Arquitectura y Gestión de Datos - Sede Central",
+   "company": "INACAP",
+   "url": "https://inacap.buk.cl/trabaja-con-nosotros",
+   "location": "Santiago (Sede Central)",
+   "city": "Santiago",
+   "first_seen": "2026-12-22",
+   "date_posted": "2026-12-22",
+   "fit": "medium",
+   "status": "postulada",
+   "salary": "",
+   "category": "datos-bi",
+   "source": "LinkedIn",
+   "modality": "no_especificado",
+   "deadline": "",
+   "applied_date": "",
+   "match_pct": null,
+   "cv_listo": false,
+   "etapa": "postulada",
    "motivo": ""
   },
   {
@@ -62716,6 +62738,15 @@
   },
   {
    "etapa": "sin_respuesta",
+   "empresa": "INACAP",
+   "cargo": "Analista Senior en Arquitectura y Gestión de Datos, Sede Central",
+   "fecha": "2026-12-22",
+   "canal": "Buk (formulario de INACAP)",
+   "detalle": "INACAP pasó su CV a este proceso; formulario enviado el 22-12 con CV y carta adaptados.",
+   "url": "https://inacap.buk.cl/trabaja-con-nosotros"
+  },
+  {
+   "etapa": "sin_respuesta",
    "empresa": "IPLACEX",
    "cargo": "Analista Senior de Datos, Área de Experiencia Estudiantil",
    "fecha": "2026-12-20",
@@ -66968,7 +66999,7 @@
   },
   {
    "date": "2026-12-22",
-   "new": 87,
+   "new": 88,
    "new_high": 1,
    "new_ids": [
     "https://www.linkedin.com/jobs/view/4489113410",
@@ -67003,6 +67034,7 @@
     "https://lnkd.in/gvf_3d4k",
     "https://lnkd.in/d-iHxPEq",
     "mailto:recruitment_ikea@ikea.co.id",
+    "buk:inacap:analista-senior-arquitectura-gestion-datos",
     "https://inacap.trabajando.cl/trabajo/6163519-analista-senior-de-estudios-y-analitica-avanzada-sede-central",
     "https://www.linkedin.com/jobs/view/4504812098",
     "https://www.linkedin.com/jobs/view/4504875842",
@@ -67059,7 +67091,7 @@
     "https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=145748&c=0&j=0&tipo=convpostularavisoTrabajo",
     "https://www.independencia.cl/concurso-publico-para-proveer-el-cargo-de-coordinadora-del-programa-mujeres-jefas-de-hogar-pmjh/"
    ],
-   "cumulative": 2849
+   "cumulative": 2850
   }
  ],
  "reporte": {
