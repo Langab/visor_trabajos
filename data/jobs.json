@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:13:20.831370+00:00",
+ "updated": "2026-12-22T18:18:14.903255+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -13806,7 +13806,7 @@
    "first_seen": "2026-12-15",
    "date_posted": "2026-12-15",
    "fit": "high",
-   "status": "postulada",
+   "status": "evaluada",
    "salary": "",
    "category": "investigacion",
    "source": "LinkedIn",
@@ -62787,12 +62787,12 @@
    "url": "https://www.chiletrabajos.cl/trabajo/3932326"
   },
   {
-   "etapa": "sin_respuesta",
+   "etapa": "proceso",
    "empresa": "Fundación Ciudad del Niño",
    "cargo": "Especialista en Investigación Aplicada y Gestión del Conocimiento",
    "fecha": "2026-12-15",
    "canal": "LinkedIn (RH Conecta)",
-   "detalle": "Postulada el 15-12 por LinkedIn con CV adaptado.",
+   "detalle": "Postulada el 15-12 por LinkedIn. Lo contactaron el 22-12.",
    "url": "https://www.linkedin.com/jobs/view/4500742248"
   },
   {
