@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:33:37.992771+00:00",
+ "updated": "2026-12-24T13:54:57.058264+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -1287,7 +1287,7 @@
    "first_seen": "2026-12-24",
    "date_posted": "2026-12-23",
    "fit": "high",
-   "status": "nueva",
+   "status": "postulada",
    "salary": "",
    "category": "estudios",
    "source": "Empleos con Propósito (trabajando.cl)",
@@ -1296,7 +1296,7 @@
    "applied_date": "",
    "match_pct": 80,
    "cv_listo": false,
-   "etapa": "pendiente",
+   "etapa": "postulada",
    "motivo": ""
   },
   {
@@ -66364,6 +66364,15 @@
   {
    "etapa": "sin_respuesta",
    "empresa": "INACAP",
+   "cargo": "Analista de Datos, Dirección de Proyección Laboral (Sede Central)",
+   "fecha": "2026-12-24",
+   "canal": "Empleos con Propósito (trabajando.cl)",
+   "detalle": "Falta anotarla en el registro.",
+   "url": "https://inacap.trabajando.cl/trabajo/6164817-analista-de-datos-para-la-direccion-de-proyeccion-laboral-sede-central"
+  },
+  {
+   "etapa": "sin_respuesta",
+   "empresa": "INACAP",
    "cargo": "Analista Senior de Estudios y Analítica Avanzada, Sede Central",
    "fecha": "2026-12-22",
    "canal": "trabajando.cl (portal INACAP)",
@@ -70930,14 +70939,8 @@
  ],
  "reporte": {
   "fecha": "2026-12-24",
-  "resumen": "Corrida del 24-12: portales y 523 publicaciones del muro de LinkedIn. Lo mejor del día es un aviso nuevo de INACAP: Analista de Datos para la Dirección de Proyección Laboral, con estudios de empleabilidad y trayectorias de egresados (cierra el 30-12). En LinkedIn hay calce medio en Ripley (Reportería y Datos), Banco BICE (Inteligencia de Clientes) e IKEA (Marketing Intelligence y CRM). El muro dejó 37 oportunidades, casi todas fuera del perfil o en el extranjero.",
+  "resumen": "Corrida del 24-12: portales y 523 publicaciones del muro de LinkedIn. Lo mejor del día fue un aviso nuevo de INACAP, al que ya postuló: Analista de Datos para la Dirección de Proyección Laboral, con estudios de empleabilidad y trayectorias de egresados (cierra el 30-12). En LinkedIn hay calce medio en Ripley (Reportería y Datos), Banco BICE (Inteligencia de Clientes) e IKEA (Marketing Intelligence y CRM). El muro dejó 37 oportunidades, casi todas fuera del perfil o en el extranjero.",
   "prioridades": [
-   {
-    "id": "https://inacap.trabajando.cl/trabajo/6164817-analista-de-datos-para-la-direccion-de-proyeccion-laboral-sede-central",
-    "url": "https://inacap.trabajando.cl/trabajo/6164817-analista-de-datos-para-la-direccion-de-proyeccion-laboral-sede-central",
-    "titulo": "Analista de Datos, Proyección Laboral · INACAP",
-    "porque": "Estudios de empleabilidad y trayectorias, indicadores de impacto y tableros; nombra Sociología."
-   },
    {
     "id": "https://www.linkedin.com/jobs/view/4505994393",
     "url": "https://www.linkedin.com/jobs/view/4505994393",
