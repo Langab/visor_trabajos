@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:54:57.058264+00:00",
+ "updated": "2026-12-24T15:48:09.910926+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -3025,7 +3025,7 @@
    "first_seen": "2026-12-22",
    "date_posted": "2026-12-22",
    "fit": "medium",
-   "status": "postulada",
+   "status": "evaluada",
    "salary": "",
    "category": "datos-bi",
    "source": "LinkedIn",
@@ -66398,12 +66398,12 @@
    "url": "https://www.linkedin.com/jobs/view/4504875842"
   },
   {
-   "etapa": "sin_respuesta",
+   "etapa": "proceso",
    "empresa": "INACAP",
    "cargo": "Analista Senior en Arquitectura y Gestión de Datos, Sede Central",
    "fecha": "2026-12-22",
    "canal": "Buk (formulario de INACAP)",
-   "detalle": "INACAP pasó su CV a este proceso; formulario enviado el 22-12 con CV y carta adaptados.",
+   "detalle": "INACAP pasó su CV a este proceso; formulario enviado el 22-12. El 24-12 lo citaron a entrevista presencial para el 31-12.",
    "url": "https://inacap.buk.cl/trabaja-con-nosotros"
   },
   {
