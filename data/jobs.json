@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:53:29.713501+00:00",
+ "updated": "2026-12-25T21:53:49.291228+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -25827,7 +25827,7 @@
    "applied_date": "",
    "match_pct": 60,
    "cv_listo": false,
-   "etapa": "pendiente",
+   "etapa": "postulada",
    "motivo": ""
   },
   {
@@ -68165,6 +68165,15 @@
   }
  ],
  "postulaciones": [
+  {
+   "etapa": "sin_respuesta",
+   "empresa": "Cliente no nombrado (Erika Herrera Consultoría)",
+   "cargo": "Profesional en Gestión Social y Sistemas de Gestión",
+   "fecha": "2026-12-25",
+   "canal": "Correo a la consultora",
+   "detalle": "Postulada el 25-12 por correo, con CV y carta adaptados.",
+   "url": "Erika Herrera Consultoría|Profesional en Gestión Social y Sistemas de Gestión"
+  },
   {
    "etapa": "sin_respuesta",
    "empresa": "INACAP",
