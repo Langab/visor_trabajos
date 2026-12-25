@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:00:39.700815+00:00",
+ "updated": "2026-12-25T23:24:59.041774+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -9955,7 +9955,7 @@
    "first_seen": "2026-12-21",
    "date_posted": "2026-12-20",
    "fit": "high",
-   "status": "evaluada",
+   "status": "postulada",
    "salary": "",
    "category": "datos",
    "source": "LinkedIn",
@@ -9963,8 +9963,8 @@
    "deadline": "",
    "applied_date": "",
    "match_pct": 75,
-   "cv_listo": true,
-   "etapa": "pendiente",
+   "cv_listo": false,
+   "etapa": "postulada",
    "motivo": ""
   },
   {
@@ -14862,7 +14862,7 @@
    "first_seen": "2026-12-17",
    "date_posted": "2026-12-17",
    "fit": "high",
-   "status": "cv_listo",
+   "status": "cerrada",
    "salary": "",
    "category": "investigacion",
    "source": "LinkedIn (muro)",
@@ -14870,9 +14870,9 @@
    "deadline": "",
    "applied_date": "",
    "match_pct": 80,
-   "cv_listo": true,
-   "etapa": "pendiente",
-   "motivo": ""
+   "cv_listo": false,
+   "etapa": "caducada",
+   "motivo": "Marcada como cerrada"
   },
   {
    "id": "https://lnkd.in/gf27FZEJ",
@@ -68440,6 +68440,15 @@
   },
   {
    "etapa": "sin_respuesta",
+   "empresa": "Cencosud (Cenco Malls)",
+   "cargo": "Analista Experiencia Clientes",
+   "fecha": "2026-12-25",
+   "canal": "Portal de Cencosud",
+   "detalle": "Postulada el 25-12 en el portal de Cencosud, con CV y carta; envío confirmado en pantalla.",
+   "url": "https://www.linkedin.com/jobs/view/4504552048"
+  },
+  {
+   "etapa": "sin_respuesta",
    "empresa": "INACAP",
    "cargo": "Analista de Datos, Dirección de Proyección Laboral (Sede Central)",
    "fecha": "2026-12-24",
@@ -73118,19 +73127,13 @@
  ],
  "reporte": {
   "fecha": "2026-12-25",
-  "resumen": "Tercera pasada del 25-12 (noche): portales públicos, LinkedIn y mercados internacionales. En Chile solo aparece People4ward como calce bajo; afuera hay siete avisos nuevos, dos de ellos de investigación con calce medio. Siguen con CV y carta listos Itaú y Cenco Malls.",
+  "resumen": "Búsqueda del 25-12: portales públicos, LinkedIn y mercados internacionales. En Chile no aparecen calces altos nuevos; afuera hay siete avisos nuevos, dos de ellos de investigación. Ese mismo día se postuló a Cenco Malls y a Sancho BBDO (Bogotá). Sigue con CV y carta listos Itaú.",
   "prioridades": [
    {
     "id": "https://www.linkedin.com/jobs/view/4506186239",
     "url": "https://www.linkedin.com/jobs/view/4506186239",
     "titulo": "People Business Analyst · Itaú Chile",
     "porque": "Pide Sociología; diagnóstico de procesos, estudios cuantitativos y cualitativos. CV y carta listos; falta postular en el portal de Itaú."
-   },
-   {
-    "id": "https://www.linkedin.com/jobs/view/4504552048",
-    "url": "https://www.linkedin.com/jobs/view/4504552048",
-    "titulo": "Analista Experiencia Clientes, Cenco Malls · Cencosud",
-    "porque": "Acepta Sociología; encuestas de satisfacción, estudios e informes. CV y carta listos; falta postular en el portal de Cencosud."
    },
    {
     "id": "https://www.linkedin.com/jobs/view/4506309945",
@@ -75232,7 +75235,7 @@
     "first_seen": "2026-12-25",
     "date_posted": "2026-12-22",
     "fit": "medium",
-    "status": "nueva",
+    "status": "postulada",
     "salary": "",
     "category": "investigacion",
     "source": "LinkedIn",
@@ -75245,7 +75248,7 @@
     "remote_from_chile": false,
     "idiomas": "",
     "visa": "No menciona",
-    "etapa": "pendiente",
+    "etapa": "postulada",
     "motivo": ""
    },
    {
@@ -82427,12 +82430,22 @@
   ],
   "postulaciones": [
    {
+    "etapa": "sin_respuesta",
+    "empresa": "Sancho BBDO",
+    "cargo": "Research Analyst",
+    "fecha": "2026-12-25",
+    "canal": "LinkedIn (Solicitud sencilla)",
+    "detalle": "Postulada el 25-12 por LinkedIn, con CV y carta adaptados.",
+    "url": "https://www.linkedin.com/jobs/view/4505467006/",
+    "pais": "Colombia"
+   },
+   {
     "etapa": "proceso",
     "empresa": "YouGov",
     "cargo": "Survey Analytics Analyst II",
     "fecha": "2026-12-20",
     "canal": "Portal de YouGov (Workday)",
-    "detalle": "Postulada el 20-12 por Workday. El 22-12 RR.HH. pidió horarios para una llamada de 20 minutos.",
+    "detalle": "Postulada el 20-12 por Workday. El 22-12 RR.HH. pidió horarios para una llamada de 20 minutos; el 25-12 se le propusieron dos días.",
     "url": "https://www.linkedin.com/jobs/view/4501611625/",
     "pais": "México"
    }
@@ -82443,10 +82456,6 @@
     {
      "id": "li:4504952027",
      "porque": "Remoto con preferencia por Latinoamérica, en una organización sin fines de lucro de formación laboral. Pide investigación cualitativa e inglés fluido."
-    },
-    {
-     "id": "li:4505467006",
-     "porque": "Nombra Sociología y pide investigación cualitativa y cuantitativa, con 1 a 3 años de experiencia."
     },
     {
      "id": "li:4501246416",
