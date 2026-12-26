@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:42:03.367613+00:00",
+ "updated": "2026-12-26T16:09:15.400342+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -27952,7 +27952,7 @@
    "first_seen": "2026-12-10",
    "date_posted": "2026-12-10",
    "fit": "medium",
-   "status": "cerrada",
+   "status": "applied",
    "salary": "",
    "category": "",
    "source": "LinkedIn (muro)",
@@ -27961,8 +27961,8 @@
    "applied_date": "",
    "match_pct": 50,
    "cv_listo": false,
-   "etapa": "caducada",
-   "motivo": "Marcada como cerrada"
+   "etapa": "postulada",
+   "motivo": ""
   },
   {
    "id": "muro:espacio-publico-mesa-ninez-2026-12",
@@ -69199,6 +69199,15 @@
   }
  ],
  "postulaciones": [
+  {
+   "etapa": "sin_respuesta",
+   "empresa": "MICARE, Instituto Milenio para la Investigación del Cuidado",
+   "cargo": "Coordinadora(or) de Investigación (reemplazo)",
+   "fecha": "2026-12-26",
+   "canal": "Correo",
+   "detalle": "Enviada por correo el 26-12, después del cierre del formulario (20-12), preguntando si aún reciben postulaciones. Con CV y carta.",
+   "url": "mailto:hola@micare.cl"
+  },
   {
    "etapa": "sin_respuesta",
    "empresa": "Cliente no nombrado (Erika Herrera Consultoría)",
