@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:36:20.591521+00:00",
+ "updated": "2026-12-26T15:42:03.367613+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -27952,17 +27952,17 @@
    "first_seen": "2026-12-10",
    "date_posted": "2026-12-10",
    "fit": "medium",
-   "status": "nueva",
+   "status": "cerrada",
    "salary": "",
    "category": "",
    "source": "LinkedIn (muro)",
    "modality": "",
-   "deadline": "",
+   "deadline": "2026-12-20",
    "applied_date": "",
    "match_pct": 50,
    "cv_listo": false,
-   "etapa": "pendiente",
-   "motivo": ""
+   "etapa": "caducada",
+   "motivo": "Marcada como cerrada"
   },
   {
    "id": "muro:espacio-publico-mesa-ninez-2026-12",
@@ -73940,19 +73940,13 @@
  ],
  "reporte": {
   "fecha": "2026-12-26",
-  "resumen": "Búsqueda del 26-12: Empleos Públicos, Empleos con Propósito, Get on Board, investigación, LinkedIn y 522 publicaciones del muro. No aparecen calces altos nuevos. En el muro sigue abierta la coordinación de investigación de MICARE y hay una consultoría de CLEAR LAC que cierra el 28-12. Sigue con CV y carta listos Itaú.",
+  "resumen": "Búsqueda del 26-12: Empleos Públicos, Empleos con Propósito, Get on Board, investigación, LinkedIn y 522 publicaciones del muro. No aparecen calces altos nuevos. En el muro hay una consultoría de CLEAR LAC que cierra el 28-12. Sigue con CV y carta listos Itaú.",
   "prioridades": [
    {
     "id": "https://www.linkedin.com/jobs/view/4506186239",
     "url": "https://www.linkedin.com/jobs/view/4506186239",
     "titulo": "People Business Analyst · Itaú Chile",
     "porque": "Pide Sociología; diagnóstico de procesos, estudios cuantitativos y cualitativos. CV y carta listos; falta postular en el portal de Itaú."
-   },
-   {
-    "id": "muro:micare-coordinador-investigacion-2026-12",
-    "url": "mailto:hola@micare.cl",
-    "titulo": "Coordinador/a de Investigación (reemplazo) · MICARE",
-    "porque": "Ciencias sociales con 2 a 3 años coordinando investigación; 20 horas semanales, enero a septiembre 2027."
    },
    {
     "id": "muro:clearlac-agenda-evaluacion-guatemala-2026-12",
