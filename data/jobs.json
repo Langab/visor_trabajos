@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:17:56.164867+00:00",
+ "updated": "2026-12-27T22:14:15.665519+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -75452,7 +75452,7 @@
     "first_seen": "2026-12-27",
     "date_posted": "2026-12-27",
     "fit": "medium",
-    "status": "cv_listo",
+    "status": "postulada",
     "salary": "",
     "category": "investigacion",
     "source": "LinkedIn",
@@ -75460,12 +75460,12 @@
     "deadline": "",
     "applied_date": "",
     "match_pct": 65,
-    "cv_listo": true,
+    "cv_listo": false,
     "country": "México",
     "remote_from_chile": false,
     "idiomas": "",
     "visa": "El formulario pregunta si ya tiene permiso para trabajar en México; no menciona patrocinio",
-    "etapa": "pendiente",
+    "etapa": "postulada",
     "motivo": ""
    },
    {
@@ -93984,6 +93984,16 @@
   "postulaciones": [
    {
     "etapa": "sin_respuesta",
+    "empresa": "Prolific",
+    "cargo": "Human Data Quality Analyst",
+    "fecha": "2026-12-27",
+    "canal": "Portal de Prolific (Greenhouse)",
+    "detalle": "Postulada el 27-12 en el portal de Prolific, con CV y carta en inglés.",
+    "url": "https://job-boards.eu.greenhouse.io/prolific/jobs/4748255101",
+    "pais": "México"
+   },
+   {
+    "etapa": "sin_respuesta",
     "empresa": "Sancho BBDO",
     "cargo": "Research Analyst",
     "fecha": "2026-12-25",
@@ -94006,10 +94016,6 @@
   "reporte": {
    "fecha": "2026-12-27",
    "prioridades": [
-    {
-     "id": "li:4465803289",
-     "porque": "CV y carta listos. Calidad de datos producidos por personas, para entrenar modelos de IA. Valora investigación con encuestas y codificación. Remoto dentro de México."
-    },
     {
      "id": "li:4504952027",
      "porque": "Remoto con preferencia por Latinoamérica, en una organización sin fines de lucro de formación laboral. Pide investigación cualitativa e inglés fluido."
