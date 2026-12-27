@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:14:15.665519+00:00",
+ "updated": "2026-12-27T22:15:45.453996+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -25334,7 +25334,7 @@
    "first_seen": "2026-12-26",
    "date_posted": "2026-12-12",
    "fit": "low",
-   "status": "nueva",
+   "status": "postulada",
    "salary": "",
    "category": "estudios",
    "source": "LinkedIn (muro)",
@@ -25343,7 +25343,7 @@
    "applied_date": "",
    "match_pct": 35,
    "cv_listo": false,
-   "etapa": "pendiente",
+   "etapa": "postulada",
    "motivo": ""
   },
   {
@@ -70455,6 +70455,15 @@
  "postulaciones": [
   {
    "etapa": "sin_respuesta",
+   "empresa": "CLEAR-LAC (con SEGEPLAN)",
+   "cargo": "Consultoría individual Agenda Nacional de Evaluación de Guatemala",
+   "fecha": "2026-12-27",
+   "canal": "Correo (clearlac@uc.cl)",
+   "detalle": "Enviada por correo el 27-12 con propuesta técnica, propuesta financiera, CV y declaración de conflicto de interés firmada. Resultado esperado hacia el 11-01-2027.",
+   "url": "https://www.clearlac.org/convocatorias/consultora-individual-para-la-agenda-nacional-de-evaluacion-de-guatemala"
+  },
+  {
+   "etapa": "sin_respuesta",
    "empresa": "MICARE, Instituto Milenio para la Investigación del Cuidado",
    "cargo": "Coordinadora(or) de Investigación (reemplazo)",
    "fecha": "2026-12-26",
@@ -75275,12 +75284,6 @@
     "url": "https://www.linkedin.com/jobs/view/4506186239",
     "titulo": "People Business Analyst · Itaú Chile",
     "porque": "Pide Sociología; diagnóstico de procesos, estudios cuantitativos y cualitativos. CV y carta listos; falta postular en el portal de Itaú."
-   },
-   {
-    "id": "muro:clearlac-agenda-evaluacion-guatemala-2026-12",
-    "url": "",
-    "titulo": "Consultoría Agenda Nacional de Evaluación de Guatemala · CLEAR LAC",
-    "porque": "Evaluación de programas públicos; pide posgrado. Cierra el 28-12."
    }
   ]
  },
