@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:20:42.822912+00:00",
+ "updated": "2026-12-27T18:22:54.675239+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -627,7 +627,7 @@
    "first_seen": "2026-12-27",
    "date_posted": "2026-12-27",
    "fit": "medium",
-   "status": "nueva",
+   "status": "descartada",
    "salary": "",
    "category": "datos-bi",
    "source": "LinkedIn (muro)",
@@ -636,7 +636,7 @@
    "applied_date": "",
    "match_pct": null,
    "cv_listo": false,
-   "etapa": "pendiente",
+   "etapa": "descartada",
    "motivo": ""
   },
   {
@@ -75268,19 +75268,13 @@
  ],
  "reporte": {
   "fecha": "2026-12-27",
-  "resumen": "Búsqueda del 27-12: Empleos Públicos, Empleos con Propósito, Get on Board, investigación, LinkedIn y 523 publicaciones del muro. No hay calces altos nuevos. Lo más cercano es Analista de Datos en INACAP (subgerencia de datos), que pide ingeniería o carrera afín. Itaú sigue con CV y carta listos.",
+  "resumen": "Búsqueda del 27-12: Empleos Públicos, Empleos con Propósito, Get on Board, investigación, LinkedIn y 523 publicaciones del muro. No hay calces altos nuevos. El aviso de Analista de Datos de INACAP que circula en el muro es el mismo al que ya postulaste el 18-12. Itaú sigue con CV y carta listos.",
   "prioridades": [
    {
     "id": "https://www.linkedin.com/jobs/view/4506186239",
     "url": "https://www.linkedin.com/jobs/view/4506186239",
     "titulo": "People Business Analyst · Itaú Chile",
     "porque": "Pide Sociología; diagnóstico de procesos, estudios cuantitativos y cualitativos. CV y carta listos; falta postular en el portal de Itaú."
-   },
-   {
-    "id": "muro:inacap-analista-datos-subgerencia-2026-12",
-    "url": "",
-    "titulo": "Analista de Datos, Subgerencia de Datos · INACAP",
-    "porque": "BI, analítica y transformación con IA. Pide ingeniería o carrera afín y 3 a 4 años en BI."
    },
    {
     "id": "muro:clearlac-agenda-evaluacion-guatemala-2026-12",
