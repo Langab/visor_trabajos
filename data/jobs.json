@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:31:59.055940+00:00",
+ "updated": "2026-12-27T19:17:56.164867+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -75446,13 +75446,13 @@
     "id": "li:4465803289",
     "title": "Human Data Quality Analyst, AI Business",
     "company": "Prolific",
-    "url": "https://www.linkedin.com/jobs/view/4465803289/",
+    "url": "https://job-boards.eu.greenhouse.io/prolific/jobs/4748255101",
     "location": "Mexico City Metropolitan Area",
     "city": "Remoto (México)",
     "first_seen": "2026-12-27",
     "date_posted": "2026-12-27",
     "fit": "medium",
-    "status": "nueva",
+    "status": "cv_listo",
     "salary": "",
     "category": "investigacion",
     "source": "LinkedIn",
@@ -75460,7 +75460,7 @@
     "deadline": "",
     "applied_date": "",
     "match_pct": 65,
-    "cv_listo": false,
+    "cv_listo": true,
     "country": "México",
     "remote_from_chile": false,
     "idiomas": "",
@@ -94008,7 +94008,7 @@
    "prioridades": [
     {
      "id": "li:4465803289",
-     "porque": "Calidad de datos producidos por personas, para entrenar modelos de IA. Valora investigación con encuestas y codificación. Remoto dentro de México."
+     "porque": "CV y carta listos. Calidad de datos producidos por personas, para entrenar modelos de IA. Valora investigación con encuestas y codificación. Remoto dentro de México."
     },
     {
      "id": "li:4504952027",
