@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:01:22.604252+00:00",
+ "updated": "2026-12-28T15:06:10.823470+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -1067,7 +1067,7 @@
    "first_seen": "2026-12-28",
    "date_posted": "2026-12-28",
    "fit": "medium",
-   "status": "nueva",
+   "status": "cv_listo",
    "salary": "$2.221.680 brutos para ingresos externos, más bono trimestral",
    "category": "gestion-publica",
    "source": "Empleos Públicos",
@@ -1075,7 +1075,7 @@
    "deadline": "2027-01-04",
    "applied_date": "",
    "match_pct": 62,
-   "cv_listo": false,
+   "cv_listo": true,
    "etapa": "pendiente",
    "motivo": ""
   },
@@ -76326,7 +76326,7 @@
     "id": "https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=145850&c=0&j=0&tipo=convpostularavisoTrabajo",
     "url": "https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=145850&c=0&j=0&tipo=convpostularavisoTrabajo",
     "titulo": "Coordinador(a) de Gestión · Corporación de Asistencia Judicial RM",
-    "porque": "Nombra Sociología; planificación, control de gestión e indicadores. Pide 2 años en sector público. Cierra el 04-01."
+    "porque": "Nombra Sociología; planificación, control de gestión e indicadores. CV y carta listos; faltan dos certificados del Registro Civil. Cierra el 04-01."
    },
    {
     "id": "https://www.linkedin.com/jobs/view/4506186239",
