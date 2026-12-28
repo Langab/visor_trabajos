@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:06:10.823470+00:00",
+ "updated": "2026-12-28T16:38:19.527956+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -1067,7 +1067,7 @@
    "first_seen": "2026-12-28",
    "date_posted": "2026-12-28",
    "fit": "medium",
-   "status": "cv_listo",
+   "status": "postulada",
    "salary": "$2.221.680 brutos para ingresos externos, más bono trimestral",
    "category": "gestion-publica",
    "source": "Empleos Públicos",
@@ -1075,8 +1075,8 @@
    "deadline": "2027-01-04",
    "applied_date": "",
    "match_pct": 62,
-   "cv_listo": true,
-   "etapa": "pendiente",
+   "cv_listo": false,
+   "etapa": "postulada",
    "motivo": ""
   },
   {
@@ -71445,6 +71445,15 @@
  "postulaciones": [
   {
    "etapa": "sin_respuesta",
+   "empresa": "Corporación de Asistencia Judicial RM",
+   "cargo": "Coordinador(a) de Gestión, Dirección Regional Metropolitana Norte",
+   "fecha": "2026-12-28",
+   "canal": "Empleos Públicos",
+   "detalle": "Postulada el 28-12. Evaluación del 05 al 15-01-2027; resultados en cajmetro.cl.",
+   "url": "https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=145850&c=0&j=0&tipo=convpostularavisoTrabajo"
+  },
+  {
+   "etapa": "sin_respuesta",
    "empresa": "CLEAR-LAC (con SEGEPLAN)",
    "cargo": "Consultoría individual Agenda Nacional de Evaluación de Guatemala",
    "fecha": "2026-12-27",
@@ -76322,12 +76331,6 @@
   "fecha": "2026-12-28",
   "resumen": "Búsqueda del 28-12: Empleos Públicos, Empleos con Propósito, Get on Board, investigación, LinkedIn (40 avisos nuevos) y 519 publicaciones del muro (31 oportunidades, casi todas becas o cargos fuera de Chile). Lo más cercano a tu perfil: Coordinador(a) de Gestión en la Corporación de Asistencia Judicial, que nombra Sociología y cierra el 04-01. Itaú sigue con CV y carta listos.",
   "prioridades": [
-   {
-    "id": "https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=145850&c=0&j=0&tipo=convpostularavisoTrabajo",
-    "url": "https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=145850&c=0&j=0&tipo=convpostularavisoTrabajo",
-    "titulo": "Coordinador(a) de Gestión · Corporación de Asistencia Judicial RM",
-    "porque": "Nombra Sociología; planificación, control de gestión e indicadores. CV y carta listos; faltan dos certificados del Registro Civil. Cierra el 04-01."
-   },
    {
     "id": "https://www.linkedin.com/jobs/view/4506186239",
     "url": "https://www.linkedin.com/jobs/view/4506186239",
