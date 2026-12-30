@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:29:06.074995+00:00",
+ "updated": "2026-12-30T11:48:54.076965+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -80828,7 +80828,7 @@
     "first_seen": "2026-12-30",
     "date_posted": "2026-12-29",
     "fit": "medium",
-    "status": "nueva",
+    "status": "postulada",
     "salary": "",
     "category": "investigacion",
     "source": "LinkedIn",
@@ -80841,7 +80841,7 @@
     "remote_from_chile": false,
     "idiomas": "",
     "visa": "No menciona; con la residencia Mercosur no hace falta patrocinio",
-    "etapa": "pendiente",
+    "etapa": "postulada",
     "motivo": ""
    },
    {
@@ -84390,11 +84390,11 @@
     "first_seen": "2026-12-30",
     "date_posted": "2026-12-28",
     "fit": "medium",
-    "status": "nueva",
+    "status": "postulada",
     "salary": "",
     "category": "investigacion",
     "source": "LinkedIn",
-    "modality": "no_especificado",
+    "modality": "hibrido",
     "deadline": "",
     "applied_date": "",
     "match_pct": 68,
@@ -84403,7 +84403,7 @@
     "remote_from_chile": false,
     "idiomas": "Inglés avanzado",
     "visa": "No menciona",
-    "etapa": "pendiente",
+    "etapa": "postulada",
     "motivo": ""
    },
    {
@@ -106144,6 +106144,26 @@
    }
   ],
   "postulaciones": [
+   {
+    "etapa": "sin_respuesta",
+    "empresa": "NielsenIQ",
+    "cargo": "Market Research Analyst | Consumer & Behavior Insights (CB&I)",
+    "fecha": "2026-12-30",
+    "canal": "Portal de NielsenIQ (SmartRecruiters)",
+    "detalle": "Postulada el 30-12 en el portal de NielsenIQ, con CV y carta en inglés.",
+    "url": "https://www.linkedin.com/jobs/view/4505586518/",
+    "pais": "Colombia"
+   },
+   {
+    "etapa": "sin_respuesta",
+    "empresa": "Banco Macro",
+    "cargo": "Analista Sr de Customer Insights - CX Investigación de Mercado",
+    "fecha": "2026-12-30",
+    "canal": "LinkedIn (Solicitud sencilla)",
+    "detalle": "Postulada el 30-12 por LinkedIn, con CV y carta adaptados.",
+    "url": "https://www.linkedin.com/jobs/view/4506225081/",
+    "pais": "Argentina"
+   },
    {
     "etapa": "sin_respuesta",
     "empresa": "Prolific",
