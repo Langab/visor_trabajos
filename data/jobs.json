@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:45:00.254727+00:00",
+ "updated": "2026-12-30T12:58:16.244561+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -4390,7 +4390,7 @@
    "first_seen": "2026-12-30",
    "date_posted": "2026-12-29",
    "fit": "medium",
-   "status": "cv_listo",
+   "status": "postulada",
    "salary": "",
    "category": "datos-bi",
    "source": "Empleos con Propósito",
@@ -4398,8 +4398,8 @@
    "deadline": "2027-02-27",
    "applied_date": "",
    "match_pct": 60,
-   "cv_listo": true,
-   "etapa": "pendiente",
+   "cv_listo": false,
+   "etapa": "postulada",
    "motivo": ""
   },
   {
@@ -76975,6 +76975,15 @@
    "canal": "Correo",
    "detalle": "Postulada el 30-12 por correo con CV y carta.",
    "url": "https://www.chiletrabajos.cl/trabajo/analista-de-gestion-y-control-de-organizaciones-sociales-3956711"
+  },
+  {
+   "etapa": "sin_respuesta",
+   "empresa": "Universidad Mayor",
+   "cargo": "Analista de Negocio y Datos",
+   "fecha": "2026-12-30",
+   "canal": "trabajando.cl",
+   "detalle": "Postulada el 30-12 en el portal de empleos de la U. Mayor con CV adaptado y cuestionario.",
+   "url": "https://umayor.trabajando.cl/trabajo/6166292-analista-de-negocio-y-datos-universidad-mayor-santiago"
   },
   {
    "etapa": "sin_respuesta",
