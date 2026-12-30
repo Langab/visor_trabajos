@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:48:54.076965+00:00",
+ "updated": "2026-12-30T12:02:00.121732+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -2071,6 +2071,28 @@
    "motivo": ""
   },
   {
+   "id": "muro:iganer-asesor-ate-liderazgo-escolar-2027",
+   "title": "Asesor/a ATE en liderazgo escolar",
+   "company": "Fundación IGANER",
+   "url": "mailto:daniel@iganer.cl",
+   "location": "Santiago y regiones",
+   "city": "Santiago",
+   "first_seen": "2026-12-30",
+   "date_posted": "2026-12-29",
+   "fit": "low",
+   "status": "descartada",
+   "salary": "",
+   "category": "otros",
+   "source": "LinkedIn (muro)",
+   "modality": "no_especificado",
+   "deadline": null,
+   "applied_date": "",
+   "match_pct": null,
+   "cv_listo": false,
+   "etapa": "descartada",
+   "motivo": ""
+  },
+  {
    "id": "https://www.linkedin.com/jobs/view/4505004587",
    "title": "Especialista en protección de datos",
    "company": "HF Solutions",
@@ -3979,6 +4001,50 @@
    "source": "Empleos con Propósito",
    "modality": "no_especificado",
    "deadline": "",
+   "applied_date": "",
+   "match_pct": null,
+   "cv_listo": false,
+   "etapa": "descartada",
+   "motivo": ""
+  },
+  {
+   "id": "https://myv.trabajando.cl/trabajo/6165988-analista-de-business-intelligence",
+   "title": "Analista de Business Intelligence",
+   "company": "Martínez y Valdivieso",
+   "url": "https://myv.trabajando.cl/trabajo/6165988-analista-de-business-intelligence",
+   "location": "Las Condes, Santiago (mixta)",
+   "city": "Santiago",
+   "first_seen": "2026-12-30",
+   "date_posted": "2026-12-28",
+   "fit": "low",
+   "status": "nueva",
+   "salary": "",
+   "category": "datos-bi",
+   "source": "LinkedIn (muro)",
+   "modality": "no_especificado",
+   "deadline": "2027-02-26",
+   "applied_date": "",
+   "match_pct": 40,
+   "cv_listo": false,
+   "etapa": "pendiente",
+   "motivo": ""
+  },
+  {
+   "id": "muro:bo-consulting-analista-planificacion-control-gestion-2026-12",
+   "title": "Analista de Planificación y Control de Gestión",
+   "company": "Empresa de tecnología (vía BO Consulting)",
+   "url": "https://lnkd.in/dSUt_gWF",
+   "location": "Providencia, Santiago (presencial)",
+   "city": "Santiago",
+   "first_seen": "2026-12-30",
+   "date_posted": "2026-12-28",
+   "fit": "low",
+   "status": "descartada",
+   "salary": "",
+   "category": "otros",
+   "source": "LinkedIn (muro)",
+   "modality": "no_especificado",
+   "deadline": null,
    "applied_date": "",
    "match_pct": null,
    "cv_listo": false,
@@ -79199,7 +79265,7 @@
   },
   {
    "date": "2026-12-30",
-   "new": 130,
+   "new": 133,
    "new_high": 1,
    "new_ids": [
     "https://www.linkedin.com/jobs/view/4507309859",
@@ -79284,6 +79350,7 @@
     "muro:oim-chile-movement-operations-g5-2027",
     "muro:oim-chile-operation-associate-avr-2027",
     "muro:cerro-navia-jefe-remuneraciones-2027",
+    "muro:iganer-asesor-ate-liderazgo-escolar-2027",
     "https://www.linkedin.com/jobs/view/4505036101",
     "https://www.linkedin.com/jobs/view/4505016204",
     "https://www.linkedin.com/jobs/view/4505023616",
@@ -79331,21 +79398,17 @@
     "https://unab.trabajando.cl/trabajo/6165501-asesor-a-de-calidad",
     "https://uandes.trabajando.cl/trabajo/6165807-especialista-de-proteccion-de-datos-personales",
     "https://www.laborum.cl/empleos/analista-de-desarrollo-organizacional-y-seleccion-universidad-diego-portales-1118711664.html",
+    "https://myv.trabajando.cl/trabajo/6165988-analista-de-business-intelligence",
+    "muro:bo-consulting-analista-planificacion-control-gestion-2026-12",
     "cmf:modelos-internos-riesgo-2026-12"
    ],
-   "cumulative": 3377
+   "cumulative": 3380
   }
  ],
  "reporte": {
   "fecha": "2026-12-30",
-  "resumen": "Búsqueda del 30-12: Empleos Públicos, Empleos con Propósito, Get on Board, investigación y 109 avisos nuevos de LinkedIn. Lo más cercano a tu perfil: Analista de Gestión y Control de Organizaciones Sociales en Red de Alimentos, que nombra Sociología y se postula por correo. Itaú sigue con CV y carta listos. Muro de LinkedIn (520 publicaciones): 43 oportunidades, ninguna mejor que las prioridades.",
+  "resumen": "Búsqueda del 30-12: Empleos Públicos, Empleos con Propósito, Get on Board, investigación y 109 avisos nuevos de LinkedIn. La postulación a Red de Alimentos ya salió. Itaú sigue con CV y carta listos. El muro de LinkedIn se revisó dos veces (520 y 498 publicaciones): la segunda dejó una sola oferta nueva de datos, de calce bajo.",
   "prioridades": [
-   {
-    "id": "https://www.chiletrabajos.cl/trabajo/analista-de-gestion-y-control-de-organizaciones-sociales-3956711",
-    "url": "https://www.chiletrabajos.cl/trabajo/analista-de-gestion-y-control-de-organizaciones-sociales-3956711",
-    "titulo": "Analista de Gestión y Control de Organizaciones Sociales · Red de Alimentos",
-    "porque": "Nombra Sociología; indicadores, alertas y mejora de procesos con más de 500 organizaciones. Se postula por correo."
-   },
    {
     "id": "https://www.linkedin.com/jobs/view/4506186239",
     "url": "https://www.linkedin.com/jobs/view/4506186239",
