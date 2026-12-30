@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:54:03.545557+00:00",
+ "updated": "2026-12-30T11:29:06.074995+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -1772,7 +1772,7 @@
    "first_seen": "2026-12-30",
    "date_posted": "2026-12-29",
    "fit": "high",
-   "status": "nueva",
+   "status": "postulada",
    "salary": "",
    "category": "ong",
    "source": "Empleos con Propósito",
@@ -1781,7 +1781,7 @@
    "applied_date": "",
    "match_pct": 80,
    "cv_listo": false,
-   "etapa": "pendiente",
+   "etapa": "postulada",
    "motivo": ""
   },
   {
@@ -1794,7 +1794,7 @@
    "first_seen": "2026-12-30",
    "date_posted": "2026-12-29",
    "fit": "medium",
-   "status": "nueva",
+   "status": "cv_listo",
    "salary": "",
    "category": "datos-bi",
    "source": "Empleos con Propósito",
@@ -1802,7 +1802,7 @@
    "deadline": "2027-02-27",
    "applied_date": "",
    "match_pct": 60,
-   "cv_listo": false,
+   "cv_listo": true,
    "etapa": "pendiente",
    "motivo": ""
   },
@@ -1986,13 +1986,13 @@
    "id": "muro:penta-uc-docente-ciencias-sociales-2027",
    "title": "Docente de Ciencias Sociales (Sociología), Penta UC",
    "company": "Academia de Desarrollo de Talentos UC",
-   "url": "https://lnkd.in/dMs7Y2ww",
+   "url": "https://postula-pentauc.epulso.cl/login",
    "location": "Macul, Santiago",
    "city": "Santiago",
    "first_seen": "2026-12-30",
    "date_posted": "2026-12-29",
-   "fit": "low",
-   "status": "descartada",
+   "fit": "medium",
+   "status": "cv_listo",
    "salary": "",
    "category": "otros",
    "source": "LinkedIn (muro)",
@@ -2000,8 +2000,8 @@
    "deadline": "2027-01-11",
    "applied_date": "",
    "match_pct": null,
-   "cv_listo": false,
-   "etapa": "descartada",
+   "cv_listo": true,
+   "etapa": "pendiente",
    "motivo": ""
   },
   {
@@ -74305,6 +74305,15 @@
   }
  ],
  "postulaciones": [
+  {
+   "etapa": "sin_respuesta",
+   "empresa": "Corporación Red de Alimentos",
+   "cargo": "Analista de Gestión y Control de Organizaciones Sociales",
+   "fecha": "2026-12-30",
+   "canal": "Correo",
+   "detalle": "Postulada el 30-12 por correo con CV y carta.",
+   "url": "https://www.chiletrabajos.cl/trabajo/analista-de-gestion-y-control-de-organizaciones-sociales-3956711"
+  },
   {
    "etapa": "sin_respuesta",
    "empresa": "Corporación de Asistencia Judicial RM",
