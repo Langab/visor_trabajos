@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:29:38.888361+00:00",
+ "updated": "2026-12-31T03:47:53.838055+00:00",
  "jobs": [
   {
    "id": "https://www.empleospublicos.cl/pub/convocatorias/convFicha.aspx?i=140370&c=0&j=0&tipo=avisotrabajoficha",
@@ -263,28 +263,6 @@
    "match_pct": null,
    "cv_listo": false,
    "etapa": "descartada",
-   "motivo": ""
-  },
-  {
-   "id": "muro:grupo-falabella-data-analyst-jr-2026-12",
-   "title": "Data Analyst (JR)",
-   "company": "Grupo Falabella",
-   "url": "https://lnkd.in/dTKg3qy6",
-   "location": "Santiago",
-   "city": "Santiago",
-   "first_seen": "2026-12-31",
-   "date_posted": "2026-12-31",
-   "fit": "medium",
-   "status": "nueva",
-   "salary": "",
-   "category": "datos-bi",
-   "source": "LinkedIn (muro)",
-   "modality": "no_especificado",
-   "deadline": "",
-   "applied_date": "",
-   "match_pct": null,
-   "cv_listo": false,
-   "etapa": "pendiente",
    "motivo": ""
   },
   {
@@ -83260,10 +83238,9 @@
   },
   {
    "date": "2026-12-31",
-   "new": 51,
+   "new": 50,
    "new_high": 0,
    "new_ids": [
-    "muro:grupo-falabella-data-analyst-jr-2026-12",
     "muro:grupo-falabella-ingeniero-de-desarrollo-back-end-so-2026-12",
     "muro:grupo-falabella-senior-product-owner-regional-it-su-2026-12",
     "muro:crack-the-code-docentes-de-desarrollo-web-analisis-2026-12",
@@ -83315,7 +83292,7 @@
     "muro:max-planck-institute-for-the-history-of-science-berlin-short-term-fellowships-y-estadias-d-2026-12",
     "muro:jsps-y-unu-ias-jspsunu-postdoctoral-fellowship-202-2026-12"
    ],
-   "cumulative": 3549
+   "cumulative": 3548
   }
  ],
  "reporte": {
@@ -89132,22 +89109,22 @@
    },
    {
     "id": "muro:upn-bogota-planeacion-gobierno-dato-2026-12",
-    "title": "Analista de Gobierno del Dato y otros 2 perfiles (planeación estratégica, programación presupuestal)",
-    "company": "Universidad Pedagógica Nacional (Colombia), Oficina de Planeación",
-    "url": "https://lnkd.in/e6VpYyVn",
+    "title": "Líder del Área de Análisis Estadístico y de la Información (Oficina de Planeación)",
+    "company": "Universidad Pedagógica Nacional (Colombia)",
+    "url": "https://planeacion.upn.edu.co/%f0%9f%93%a2-convocatoria-la-oficina-de-planeacion-fortalece-su-equipo/",
     "location": "Bogotá, Colombia",
     "city": "Bogotá",
     "first_seen": "2026-12-31",
     "date_posted": "2026-12-30",
     "fit": "medium",
     "status": "nueva",
-    "salary": "",
+    "salary": "COP 6.364.488 básicos mensuales + prestaciones (≈ USD 1.815)",
     "category": "datos-bi",
     "source": "LinkedIn (muro)",
-    "modality": "no_especificado",
-    "deadline": "",
+    "modality": "presencial",
+    "deadline": "2027-01-07",
     "applied_date": "",
-    "match_pct": 65,
+    "match_pct": 70,
     "cv_listo": false,
     "country": "Colombia",
     "remote_from_chile": null,
